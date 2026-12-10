@@ -1,0 +1,5548 @@
+{
+  "months": [
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "products": {
+    "MLAND": {
+      "2025-12": {
+        "visitors": 51750,
+        "mau": 1035,
+        "registered": 469,
+        "paying": 18,
+        "returning": 6,
+        "revenue": 24952750
+      },
+      "2026-01": {
+        "visitors": 42234,
+        "mau": 876,
+        "registered": 379,
+        "paying": 14,
+        "returning": 6,
+        "revenue": 15150950
+      },
+      "2026-02": {
+        "visitors": 45881,
+        "mau": 434,
+        "registered": 141,
+        "paying": 6,
+        "returning": 2,
+        "revenue": 2188500
+      },
+      "2026-03": {
+        "visitors": 61610,
+        "mau": 999,
+        "registered": 501,
+        "paying": 29,
+        "returning": 16,
+        "revenue": 28970700
+      },
+      "2026-04": {
+        "visitors": 47110,
+        "mau": 968,
+        "registered": 433,
+        "paying": 23,
+        "returning": 13,
+        "revenue": 27007550
+      },
+      "2026-05": {
+        "visitors": 51153,
+        "mau": 787,
+        "registered": 4618,
+        "paying": 19,
+        "returning": 11,
+        "revenue": 33533400
+      },
+      "2026-06": {
+        "visitors": 25324,
+        "mau": 782,
+        "registered": 882,
+        "paying": 13,
+        "returning": 7,
+        "revenue": 12657850
+      },
+      "2026-07": {
+        "visitors": 11898,
+        "mau": 752,
+        "registered": 331,
+        "paying": 13,
+        "returning": 12,
+        "revenue": 13708800
+      },
+      "2026-08": {
+        "visitors": 183501,
+        "mau": 681,
+        "registered": 258,
+        "paying": 12,
+        "returning": 8,
+        "revenue": 2040800
+      },
+      "2026-09": {
+        "visitors": 340024,
+        "mau": 576,
+        "registered": 227,
+        "paying": 14,
+        "returning": 9,
+        "revenue": 3490600
+      },
+      "2026-10": {
+        "visitors": 229252,
+        "mau": 788,
+        "registered": 233,
+        "paying": 5,
+        "returning": 2,
+        "revenue": 4106150
+      },
+      "2026-11": {
+        "visitors": 160682,
+        "mau": 609,
+        "registered": 196,
+        "paying": 5,
+        "returning": 4,
+        "revenue": 2132300
+      }
+    },
+    "MMAP": {
+      "2025-12": {
+        "visitors": 801366,
+        "mau": 21408,
+        "registered": 7133,
+        "paying": 960,
+        "returning": 143,
+        "revenue": 288860900
+      },
+      "2026-01": {
+        "visitors": 128183,
+        "mau": 19132,
+        "registered": 4744,
+        "paying": 839,
+        "returning": 225,
+        "revenue": 234874050
+      },
+      "2026-02": {
+        "visitors": 65218,
+        "mau": 14446,
+        "registered": 3281,
+        "paying": 534,
+        "returning": 151,
+        "revenue": 156722650
+      },
+      "2026-03": {
+        "visitors": 88881,
+        "mau": 20098,
+        "registered": 7409,
+        "paying": 787,
+        "returning": 256,
+        "revenue": 136272000
+      },
+      "2026-04": {
+        "visitors": 99149,
+        "mau": 18554,
+        "registered": 7776,
+        "paying": 545,
+        "returning": 179,
+        "revenue": 199059000
+      },
+      "2026-05": {
+        "visitors": 111221,
+        "mau": 20697,
+        "registered": 8849,
+        "paying": 675,
+        "returning": 219,
+        "revenue": 219425000
+      },
+      "2026-06": {
+        "visitors": 108673,
+        "mau": 17163,
+        "registered": 7286,
+        "paying": 463,
+        "returning": 166,
+        "revenue": 206840000
+      },
+      "2026-07": {
+        "visitors": 86133,
+        "mau": 14144,
+        "registered": 6194,
+        "paying": 332,
+        "returning": 112,
+        "revenue": 135360000
+      },
+      "2026-08": {
+        "visitors": 71360,
+        "mau": 11385,
+        "registered": 3636,
+        "paying": 190,
+        "returning": 84,
+        "revenue": 100383000
+      },
+      "2026-09": {
+        "visitors": 70558,
+        "mau": 12304,
+        "registered": 3667,
+        "paying": 37,
+        "returning": 14,
+        "revenue": 87527000
+      },
+      "2026-10": {
+        "visitors": 57609,
+        "mau": 11852,
+        "registered": 4106,
+        "paying": 1,
+        "returning": 0,
+        "revenue": 9000000
+      },
+      "2026-11": {
+        "visitors": 53515,
+        "mau": 10840,
+        "registered": 3720,
+        "paying": 12,
+        "returning": 2,
+        "revenue": 40097000
+      }
+    },
+    "MCRM": {
+      "2025-12": {
+        "visitors": 772,
+        "mau": 487,
+        "registered": 61,
+        "paying": 6,
+        "returning": 0,
+        "revenue": 300238000
+      },
+      "2026-01": {
+        "visitors": 726,
+        "mau": 462,
+        "registered": 75,
+        "paying": 4,
+        "returning": 1,
+        "revenue": 59500000
+      },
+      "2026-02": {
+        "visitors": 433,
+        "mau": 286,
+        "registered": 18,
+        "paying": 4,
+        "returning": 1,
+        "revenue": 1787000
+      },
+      "2026-03": {
+        "visitors": 648,
+        "mau": 450,
+        "registered": 90,
+        "paying": 5,
+        "returning": 2,
+        "revenue": 23500000
+      },
+      "2026-04": {
+        "visitors": 639,
+        "mau": 491,
+        "registered": 148,
+        "paying": 13,
+        "returning": 3,
+        "revenue": 36101000
+      },
+      "2026-05": {
+        "visitors": 689,
+        "mau": 519,
+        "registered": 122,
+        "paying": 8,
+        "returning": 5,
+        "revenue": 81713000
+      },
+      "2026-06": {
+        "visitors": 561,
+        "mau": 424,
+        "registered": 96,
+        "paying": 5,
+        "returning": 2,
+        "revenue": 17970000
+      },
+      "2026-07": {
+        "visitors": 457,
+        "mau": 361,
+        "registered": 71,
+        "paying": 3,
+        "returning": 1,
+        "revenue": 17690000
+      },
+      "2026-08": {
+        "visitors": 549,
+        "mau": 408,
+        "registered": 95,
+        "paying": 4,
+        "returning": 1,
+        "revenue": 7691000
+      },
+      "2026-09": {
+        "visitors": 497,
+        "mau": 388,
+        "registered": 74,
+        "paying": 1,
+        "returning": 0,
+        "revenue": 500000
+      },
+      "2026-10": {
+        "visitors": 442,
+        "mau": 335,
+        "registered": 48,
+        "paying": 2,
+        "returning": 1,
+        "revenue": 7190000
+      },
+      "2026-11": {
+        "visitors": 462,
+        "mau": 319,
+        "registered": 42,
+        "paying": 1,
+        "returning": 1,
+        "revenue": 500000
+      }
+    },
+    "M3D": {
+      "2025-12": {
+        "visitors": 493,
+        "mau": 0,
+        "registered": 12,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-01": {
+        "visitors": 432,
+        "mau": 0,
+        "registered": 6,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-02": {
+        "visitors": 237,
+        "mau": 0,
+        "registered": 17,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-03": {
+        "visitors": 598,
+        "mau": 0,
+        "registered": 18,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-04": {
+        "visitors": 326,
+        "mau": 0,
+        "registered": 14,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-05": {
+        "visitors": 844,
+        "mau": 0,
+        "registered": 15,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-06": {
+        "visitors": 247,
+        "mau": 0,
+        "registered": 28,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-07": {
+        "visitors": 170,
+        "mau": 0,
+        "registered": 6,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-08": {
+        "visitors": 290,
+        "mau": 0,
+        "registered": 2,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-09": {
+        "visitors": 269,
+        "mau": 0,
+        "registered": 8,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-10": {
+        "visitors": 467,
+        "mau": 0,
+        "registered": 19,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-11": {
+        "visitors": 409,
+        "mau": 0,
+        "registered": 51,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      }
+    },
+    "MPush": {
+      "2025-12": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-01": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-02": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-03": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-04": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-05": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-06": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-07": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-08": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-09": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-10": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-11": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      }
+    },
+    "MChat": {
+      "2025-12": {
+        "visitors": 149,
+        "mau": 109,
+        "registered": 7,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-01": {
+        "visitors": 140,
+        "mau": 95,
+        "registered": 8,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-02": {
+        "visitors": 104,
+        "mau": 79,
+        "registered": 5,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-03": {
+        "visitors": 133,
+        "mau": 86,
+        "registered": 4,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-04": {
+        "visitors": 124,
+        "mau": 95,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-05": {
+        "visitors": 120,
+        "mau": 84,
+        "registered": 3,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-06": {
+        "visitors": 97,
+        "mau": 76,
+        "registered": 15,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-07": {
+        "visitors": 135,
+        "mau": 96,
+        "registered": 6,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-08": {
+        "visitors": 119,
+        "mau": 84,
+        "registered": 4,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-09": {
+        "visitors": 103,
+        "mau": 75,
+        "registered": 4,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-10": {
+        "visitors": 101,
+        "mau": 86,
+        "registered": 244,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-11": {
+        "visitors": 26,
+        "mau": 17,
+        "registered": 226,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      }
+    },
+    "MAtlas": {
+      "2025-12": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-01": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-02": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-03": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-04": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-05": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-06": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-07": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-08": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-09": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-10": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-11": {
+        "visitors": 0,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      }
+    },
+    "MValue": {
+      "2025-12": {
+        "visitors": 47,
+        "mau": 0,
+        "registered": 1,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-01": {
+        "visitors": 23,
+        "mau": 0,
+        "registered": 1,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-02": {
+        "visitors": 14,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-03": {
+        "visitors": 22,
+        "mau": 0,
+        "registered": 2,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-04": {
+        "visitors": 13,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-05": {
+        "visitors": 23,
+        "mau": 0,
+        "registered": 1,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-06": {
+        "visitors": 11,
+        "mau": 0,
+        "registered": 2,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-07": {
+        "visitors": 12,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-08": {
+        "visitors": 16,
+        "mau": 0,
+        "registered": 0,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-09": {
+        "visitors": 13,
+        "mau": 0,
+        "registered": 3,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-10": {
+        "visitors": 15,
+        "mau": 0,
+        "registered": 1,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      },
+      "2026-11": {
+        "visitors": 15,
+        "mau": 0,
+        "registered": 1,
+        "paying": 0,
+        "returning": 0,
+        "revenue": 0
+      }
+    }
+  },
+  "total": {
+    "2025-12": {
+      "visitors": 857018,
+      "mau": 22679,
+      "registered": 7745,
+      "paying": 984,
+      "returning": 149,
+      "revenue": 614051650
+    },
+    "2026-01": {
+      "visitors": 175354,
+      "mau": 20295,
+      "registered": 5246,
+      "paying": 856,
+      "returning": 233,
+      "revenue": 309525000
+    },
+    "2026-02": {
+      "visitors": 116369,
+      "mau": 15114,
+      "registered": 3488,
+      "paying": 544,
+      "returning": 154,
+      "revenue": 160698150
+    },
+    "2026-03": {
+      "visitors": 159470,
+      "mau": 21357,
+      "registered": 8076,
+      "paying": 821,
+      "returning": 275,
+      "revenue": 188742700
+    },
+    "2026-04": {
+      "visitors": 150926,
+      "mau": 19819,
+      "registered": 8414,
+      "paying": 581,
+      "returning": 196,
+      "revenue": 262167550
+    },
+    "2026-05": {
+      "visitors": 167203,
+      "mau": 21824,
+      "registered": 13660,
+      "paying": 701,
+      "returning": 236,
+      "revenue": 334671400
+    },
+    "2026-06": {
+      "visitors": 137555,
+      "mau": 18247,
+      "registered": 8377,
+      "paying": 481,
+      "returning": 175,
+      "revenue": 237467850
+    },
+    "2026-07": {
+      "visitors": 101814,
+      "mau": 15195,
+      "registered": 6699,
+      "paying": 348,
+      "returning": 126,
+      "revenue": 166758800
+    },
+    "2026-08": {
+      "visitors": 257753,
+      "mau": 12394,
+      "registered": 4034,
+      "paying": 206,
+      "returning": 94,
+      "revenue": 110114800
+    },
+    "2026-09": {
+      "visitors": 414334,
+      "mau": 13159,
+      "registered": 4009,
+      "paying": 51,
+      "returning": 22,
+      "revenue": 91517600
+    },
+    "2026-10": {
+      "visitors": 293422,
+      "mau": 12881,
+      "registered": 4797,
+      "paying": 8,
+      "returning": 3,
+      "revenue": 20296150
+    },
+    "2026-11": {
+      "visitors": 220445,
+      "mau": 11674,
+      "registered": 4335,
+      "paying": 18,
+      "returning": 7,
+      "revenue": 42729300
+    }
+  },
+  "ordersSummary": [
+    {
+      "month": "2025-12",
+      "revenue": 614051650,
+      "packages": 1340,
+      "orders": 1337,
+      "customers": 1036
+    },
+    {
+      "month": "2026-01",
+      "revenue": 309525000,
+      "packages": 1096,
+      "orders": 1096,
+      "customers": 891
+    },
+    {
+      "month": "2026-02",
+      "revenue": 160698150,
+      "packages": 659,
+      "orders": 658,
+      "customers": 558
+    },
+    {
+      "month": "2026-03",
+      "revenue": 188742700,
+      "packages": 1116,
+      "orders": 1116,
+      "customers": 856
+    },
+    {
+      "month": "2026-04",
+      "revenue": 262167550,
+      "packages": 738,
+      "orders": 734,
+      "customers": 622
+    },
+    {
+      "month": "2026-05",
+      "revenue": 334671400,
+      "packages": 912,
+      "orders": 912,
+      "customers": 740
+    },
+    {
+      "month": "2026-06",
+      "revenue": 237467850,
+      "packages": 605,
+      "orders": 604,
+      "customers": 519
+    },
+    {
+      "month": "2026-07",
+      "revenue": 166758800,
+      "packages": 523,
+      "orders": 523,
+      "customers": 378
+    },
+    {
+      "month": "2026-08",
+      "revenue": 110114800,
+      "packages": 286,
+      "orders": 285,
+      "customers": 216
+    },
+    {
+      "month": "2026-09",
+      "revenue": 91517600,
+      "packages": 106,
+      "orders": 106,
+      "customers": 60
+    },
+    {
+      "month": "2026-10",
+      "revenue": 20296150,
+      "packages": 17,
+      "orders": 16,
+      "customers": 16
+    },
+    {
+      "month": "2026-11",
+      "revenue": 42729300,
+      "packages": 28,
+      "orders": 26,
+      "customers": 22
+    }
+  ],
+  "dauTotal": [
+    {
+      "date": "2025-12-01",
+      "dau": 2550
+    },
+    {
+      "date": "2025-12-02",
+      "dau": 2613
+    },
+    {
+      "date": "2025-12-03",
+      "dau": 2623
+    },
+    {
+      "date": "2025-12-04",
+      "dau": 2522
+    },
+    {
+      "date": "2025-12-05",
+      "dau": 2452
+    },
+    {
+      "date": "2025-12-06",
+      "dau": 2060
+    },
+    {
+      "date": "2025-12-07",
+      "dau": 1915
+    },
+    {
+      "date": "2025-12-08",
+      "dau": 2535
+    },
+    {
+      "date": "2025-12-09",
+      "dau": 2528
+    },
+    {
+      "date": "2025-12-10",
+      "dau": 2543
+    },
+    {
+      "date": "2025-12-11",
+      "dau": 2650
+    },
+    {
+      "date": "2025-12-12",
+      "dau": 2639
+    },
+    {
+      "date": "2025-12-13",
+      "dau": 2091
+    },
+    {
+      "date": "2025-12-14",
+      "dau": 2024
+    },
+    {
+      "date": "2025-12-15",
+      "dau": 2698
+    },
+    {
+      "date": "2025-12-16",
+      "dau": 2751
+    },
+    {
+      "date": "2025-12-17",
+      "dau": 2809
+    },
+    {
+      "date": "2025-12-18",
+      "dau": 2981
+    },
+    {
+      "date": "2025-12-19",
+      "dau": 3027
+    },
+    {
+      "date": "2025-12-20",
+      "dau": 2263
+    },
+    {
+      "date": "2025-12-21",
+      "dau": 2371
+    },
+    {
+      "date": "2025-12-22",
+      "dau": 3037
+    },
+    {
+      "date": "2025-12-23",
+      "dau": 2825
+    },
+    {
+      "date": "2025-12-24",
+      "dau": 2944
+    },
+    {
+      "date": "2025-12-25",
+      "dau": 2926
+    },
+    {
+      "date": "2025-12-26",
+      "dau": 2672
+    },
+    {
+      "date": "2025-12-27",
+      "dau": 2364
+    },
+    {
+      "date": "2025-12-28",
+      "dau": 2092
+    },
+    {
+      "date": "2025-12-29",
+      "dau": 2729
+    },
+    {
+      "date": "2025-12-30",
+      "dau": 2541
+    },
+    {
+      "date": "2025-12-31",
+      "dau": 2459
+    },
+    {
+      "date": "2026-01-01",
+      "dau": 1596
+    },
+    {
+      "date": "2026-01-02",
+      "dau": 1678
+    },
+    {
+      "date": "2026-01-03",
+      "dau": 1678
+    },
+    {
+      "date": "2026-01-04",
+      "dau": 1791
+    },
+    {
+      "date": "2026-01-05",
+      "dau": 2457
+    },
+    {
+      "date": "2026-01-06",
+      "dau": 2372
+    },
+    {
+      "date": "2026-01-07",
+      "dau": 2367
+    },
+    {
+      "date": "2026-01-08",
+      "dau": 2385
+    },
+    {
+      "date": "2026-01-09",
+      "dau": 2311
+    },
+    {
+      "date": "2026-01-10",
+      "dau": 2171
+    },
+    {
+      "date": "2026-01-11",
+      "dau": 1865
+    },
+    {
+      "date": "2026-01-12",
+      "dau": 2488
+    },
+    {
+      "date": "2026-01-13",
+      "dau": 2485
+    },
+    {
+      "date": "2026-01-14",
+      "dau": 2810
+    },
+    {
+      "date": "2026-01-15",
+      "dau": 2694
+    },
+    {
+      "date": "2026-01-16",
+      "dau": 2729
+    },
+    {
+      "date": "2026-01-17",
+      "dau": 1993
+    },
+    {
+      "date": "2026-01-18",
+      "dau": 1834
+    },
+    {
+      "date": "2026-01-19",
+      "dau": 2349
+    },
+    {
+      "date": "2026-01-20",
+      "dau": 2341
+    },
+    {
+      "date": "2026-01-21",
+      "dau": 2470
+    },
+    {
+      "date": "2026-01-22",
+      "dau": 2529
+    },
+    {
+      "date": "2026-01-23",
+      "dau": 2380
+    },
+    {
+      "date": "2026-01-24",
+      "dau": 1673
+    },
+    {
+      "date": "2026-01-25",
+      "dau": 1661
+    },
+    {
+      "date": "2026-01-26",
+      "dau": 2427
+    },
+    {
+      "date": "2026-01-27",
+      "dau": 2519
+    },
+    {
+      "date": "2026-01-28",
+      "dau": 2713
+    },
+    {
+      "date": "2026-01-29",
+      "dau": 2485
+    },
+    {
+      "date": "2026-01-30",
+      "dau": 2273
+    },
+    {
+      "date": "2026-01-31",
+      "dau": 1622
+    },
+    {
+      "date": "2026-02-01",
+      "dau": 1511
+    },
+    {
+      "date": "2026-02-02",
+      "dau": 1942
+    },
+    {
+      "date": "2026-02-03",
+      "dau": 2012
+    },
+    {
+      "date": "2026-02-04",
+      "dau": 1940
+    },
+    {
+      "date": "2026-02-05",
+      "dau": 1857
+    },
+    {
+      "date": "2026-02-06",
+      "dau": 1714
+    },
+    {
+      "date": "2026-02-07",
+      "dau": 1568
+    },
+    {
+      "date": "2026-02-08",
+      "dau": 1136
+    },
+    {
+      "date": "2026-02-09",
+      "dau": 1716
+    },
+    {
+      "date": "2026-02-10",
+      "dau": 1616
+    },
+    {
+      "date": "2026-02-11",
+      "dau": 1520
+    },
+    {
+      "date": "2026-02-12",
+      "dau": 1370
+    },
+    {
+      "date": "2026-02-13",
+      "dau": 1087
+    },
+    {
+      "date": "2026-02-14",
+      "dau": 925
+    },
+    {
+      "date": "2026-02-15",
+      "dau": 846
+    },
+    {
+      "date": "2026-02-16",
+      "dau": 904
+    },
+    {
+      "date": "2026-02-17",
+      "dau": 1135
+    },
+    {
+      "date": "2026-02-18",
+      "dau": 991
+    },
+    {
+      "date": "2026-02-19",
+      "dau": 1053
+    },
+    {
+      "date": "2026-02-20",
+      "dau": 1050
+    },
+    {
+      "date": "2026-02-21",
+      "dau": 1173
+    },
+    {
+      "date": "2026-02-22",
+      "dau": 1194
+    },
+    {
+      "date": "2026-02-23",
+      "dau": 1710
+    },
+    {
+      "date": "2026-02-24",
+      "dau": 1710
+    },
+    {
+      "date": "2026-02-25",
+      "dau": 1957
+    },
+    {
+      "date": "2026-02-26",
+      "dau": 1975
+    },
+    {
+      "date": "2026-02-27",
+      "dau": 2286
+    },
+    {
+      "date": "2026-02-28",
+      "dau": 1749
+    },
+    {
+      "date": "2026-03-01",
+      "dau": 1569
+    },
+    {
+      "date": "2026-03-02",
+      "dau": 2117
+    },
+    {
+      "date": "2026-03-03",
+      "dau": 2029
+    },
+    {
+      "date": "2026-03-04",
+      "dau": 2188
+    },
+    {
+      "date": "2026-03-05",
+      "dau": 2568
+    },
+    {
+      "date": "2026-03-06",
+      "dau": 2435
+    },
+    {
+      "date": "2026-03-07",
+      "dau": 2078
+    },
+    {
+      "date": "2026-03-08",
+      "dau": 1661
+    },
+    {
+      "date": "2026-03-09",
+      "dau": 2337
+    },
+    {
+      "date": "2026-03-10",
+      "dau": 2665
+    },
+    {
+      "date": "2026-03-11",
+      "dau": 2624
+    },
+    {
+      "date": "2026-03-12",
+      "dau": 2584
+    },
+    {
+      "date": "2026-03-13",
+      "dau": 2514
+    },
+    {
+      "date": "2026-03-14",
+      "dau": 2087
+    },
+    {
+      "date": "2026-03-15",
+      "dau": 1934
+    },
+    {
+      "date": "2026-03-16",
+      "dau": 2453
+    },
+    {
+      "date": "2026-03-17",
+      "dau": 2457
+    },
+    {
+      "date": "2026-03-18",
+      "dau": 2592
+    },
+    {
+      "date": "2026-03-19",
+      "dau": 2493
+    },
+    {
+      "date": "2026-03-20",
+      "dau": 2330
+    },
+    {
+      "date": "2026-03-21",
+      "dau": 1967
+    },
+    {
+      "date": "2026-03-22",
+      "dau": 1836
+    },
+    {
+      "date": "2026-03-23",
+      "dau": 2536
+    },
+    {
+      "date": "2026-03-24",
+      "dau": 2618
+    },
+    {
+      "date": "2026-03-25",
+      "dau": 2599
+    },
+    {
+      "date": "2026-03-26",
+      "dau": 2427
+    },
+    {
+      "date": "2026-03-27",
+      "dau": 2397
+    },
+    {
+      "date": "2026-03-28",
+      "dau": 1982
+    },
+    {
+      "date": "2026-03-29",
+      "dau": 1771
+    },
+    {
+      "date": "2026-03-30",
+      "dau": 2412
+    },
+    {
+      "date": "2026-03-31",
+      "dau": 2432
+    },
+    {
+      "date": "2026-04-01",
+      "dau": 2371
+    },
+    {
+      "date": "2026-04-02",
+      "dau": 2370
+    },
+    {
+      "date": "2026-04-03",
+      "dau": 2262
+    },
+    {
+      "date": "2026-04-04",
+      "dau": 1899
+    },
+    {
+      "date": "2026-04-05",
+      "dau": 1728
+    },
+    {
+      "date": "2026-04-06",
+      "dau": 2467
+    },
+    {
+      "date": "2026-04-07",
+      "dau": 2225
+    },
+    {
+      "date": "2026-04-08",
+      "dau": 2182
+    },
+    {
+      "date": "2026-04-09",
+      "dau": 2119
+    },
+    {
+      "date": "2026-04-10",
+      "dau": 2169
+    },
+    {
+      "date": "2026-04-11",
+      "dau": 1862
+    },
+    {
+      "date": "2026-04-12",
+      "dau": 1533
+    },
+    {
+      "date": "2026-04-13",
+      "dau": 2228
+    },
+    {
+      "date": "2026-04-14",
+      "dau": 2201
+    },
+    {
+      "date": "2026-04-15",
+      "dau": 2244
+    },
+    {
+      "date": "2026-04-16",
+      "dau": 2373
+    },
+    {
+      "date": "2026-04-17",
+      "dau": 2053
+    },
+    {
+      "date": "2026-04-18",
+      "dau": 1900
+    },
+    {
+      "date": "2026-04-19",
+      "dau": 1736
+    },
+    {
+      "date": "2026-04-20",
+      "dau": 2486
+    },
+    {
+      "date": "2026-04-21",
+      "dau": 2533
+    },
+    {
+      "date": "2026-04-22",
+      "dau": 2173
+    },
+    {
+      "date": "2026-04-23",
+      "dau": 2316
+    },
+    {
+      "date": "2026-04-24",
+      "dau": 2279
+    },
+    {
+      "date": "2026-04-25",
+      "dau": 1919
+    },
+    {
+      "date": "2026-04-26",
+      "dau": 1863
+    },
+    {
+      "date": "2026-04-27",
+      "dau": 1805
+    },
+    {
+      "date": "2026-04-28",
+      "dau": 2120
+    },
+    {
+      "date": "2026-04-29",
+      "dau": 1987
+    },
+    {
+      "date": "2026-04-30",
+      "dau": 1526
+    },
+    {
+      "date": "2026-05-01",
+      "dau": 1567
+    },
+    {
+      "date": "2026-05-02",
+      "dau": 1642
+    },
+    {
+      "date": "2026-05-03",
+      "dau": 1595
+    },
+    {
+      "date": "2026-05-04",
+      "dau": 2475
+    },
+    {
+      "date": "2026-05-05",
+      "dau": 2106
+    },
+    {
+      "date": "2026-05-06",
+      "dau": 2191
+    },
+    {
+      "date": "2026-05-07",
+      "dau": 2279
+    },
+    {
+      "date": "2026-05-08",
+      "dau": 2245
+    },
+    {
+      "date": "2026-05-09",
+      "dau": 2109
+    },
+    {
+      "date": "2026-05-10",
+      "dau": 1994
+    },
+    {
+      "date": "2026-05-11",
+      "dau": 2492
+    },
+    {
+      "date": "2026-05-12",
+      "dau": 2549
+    },
+    {
+      "date": "2026-05-13",
+      "dau": 2540
+    },
+    {
+      "date": "2026-05-14",
+      "dau": 2472
+    },
+    {
+      "date": "2026-05-15",
+      "dau": 2522
+    },
+    {
+      "date": "2026-05-16",
+      "dau": 2115
+    },
+    {
+      "date": "2026-05-17",
+      "dau": 1947
+    },
+    {
+      "date": "2026-05-18",
+      "dau": 2880
+    },
+    {
+      "date": "2026-05-19",
+      "dau": 2620
+    },
+    {
+      "date": "2026-05-20",
+      "dau": 2514
+    },
+    {
+      "date": "2026-05-21",
+      "dau": 2500
+    },
+    {
+      "date": "2026-05-22",
+      "dau": 2351
+    },
+    {
+      "date": "2026-05-23",
+      "dau": 2128
+    },
+    {
+      "date": "2026-05-24",
+      "dau": 1885
+    },
+    {
+      "date": "2026-05-25",
+      "dau": 2136
+    },
+    {
+      "date": "2026-05-26",
+      "dau": 2045
+    },
+    {
+      "date": "2026-05-27",
+      "dau": 2122
+    },
+    {
+      "date": "2026-05-28",
+      "dau": 2079
+    },
+    {
+      "date": "2026-05-29",
+      "dau": 2270
+    },
+    {
+      "date": "2026-05-30",
+      "dau": 1930
+    },
+    {
+      "date": "2026-05-31",
+      "dau": 1793
+    },
+    {
+      "date": "2026-06-01",
+      "dau": 51
+    },
+    {
+      "date": "2026-06-02",
+      "dau": 2173
+    },
+    {
+      "date": "2026-06-03",
+      "dau": 2179
+    },
+    {
+      "date": "2026-06-04",
+      "dau": 2234
+    },
+    {
+      "date": "2026-06-05",
+      "dau": 2135
+    },
+    {
+      "date": "2026-06-06",
+      "dau": 1819
+    },
+    {
+      "date": "2026-06-07",
+      "dau": 1817
+    },
+    {
+      "date": "2026-06-08",
+      "dau": 1996
+    },
+    {
+      "date": "2026-06-09",
+      "dau": 1969
+    },
+    {
+      "date": "2026-06-10",
+      "dau": 1868
+    },
+    {
+      "date": "2026-06-11",
+      "dau": 2020
+    },
+    {
+      "date": "2026-06-12",
+      "dau": 1858
+    },
+    {
+      "date": "2026-06-13",
+      "dau": 1789
+    },
+    {
+      "date": "2026-06-14",
+      "dau": 1591
+    },
+    {
+      "date": "2026-06-15",
+      "dau": 2304
+    },
+    {
+      "date": "2026-06-16",
+      "dau": 1949
+    },
+    {
+      "date": "2026-06-17",
+      "dau": 1990
+    },
+    {
+      "date": "2026-06-18",
+      "dau": 1898
+    },
+    {
+      "date": "2026-06-20",
+      "dau": 1510
+    },
+    {
+      "date": "2026-06-21",
+      "dau": 1489
+    },
+    {
+      "date": "2026-06-22",
+      "dau": 1856
+    },
+    {
+      "date": "2026-06-23",
+      "dau": 1750
+    },
+    {
+      "date": "2026-06-24",
+      "dau": 1786
+    },
+    {
+      "date": "2026-06-25",
+      "dau": 1534
+    },
+    {
+      "date": "2026-06-26",
+      "dau": 1724
+    },
+    {
+      "date": "2026-06-27",
+      "dau": 1544
+    },
+    {
+      "date": "2026-06-28",
+      "dau": 1472
+    },
+    {
+      "date": "2026-06-29",
+      "dau": 2604
+    },
+    {
+      "date": "2026-06-30",
+      "dau": 2474
+    },
+    {
+      "date": "2026-07-01",
+      "dau": 2322
+    },
+    {
+      "date": "2026-07-02",
+      "dau": 286
+    },
+    {
+      "date": "2026-07-03",
+      "dau": 1952
+    },
+    {
+      "date": "2026-07-04",
+      "dau": 1589
+    },
+    {
+      "date": "2026-07-05",
+      "dau": 1294
+    },
+    {
+      "date": "2026-07-08",
+      "dau": 119
+    },
+    {
+      "date": "2026-07-09",
+      "dau": 139
+    },
+    {
+      "date": "2026-07-10",
+      "dau": 362
+    },
+    {
+      "date": "2026-07-11",
+      "dau": 80
+    },
+    {
+      "date": "2026-07-12",
+      "dau": 88
+    },
+    {
+      "date": "2026-07-13",
+      "dau": 1790
+    },
+    {
+      "date": "2026-07-14",
+      "dau": 1836
+    },
+    {
+      "date": "2026-07-15",
+      "dau": 1847
+    },
+    {
+      "date": "2026-07-16",
+      "dau": 1749
+    },
+    {
+      "date": "2026-07-17",
+      "dau": 1781
+    },
+    {
+      "date": "2026-07-18",
+      "dau": 1565
+    },
+    {
+      "date": "2026-07-19",
+      "dau": 1537
+    },
+    {
+      "date": "2026-07-20",
+      "dau": 1701
+    },
+    {
+      "date": "2026-07-21",
+      "dau": 1884
+    },
+    {
+      "date": "2026-07-22",
+      "dau": 1734
+    },
+    {
+      "date": "2026-07-23",
+      "dau": 1685
+    },
+    {
+      "date": "2026-07-24",
+      "dau": 1586
+    },
+    {
+      "date": "2026-07-25",
+      "dau": 1398
+    },
+    {
+      "date": "2026-07-26",
+      "dau": 1296
+    },
+    {
+      "date": "2026-07-27",
+      "dau": 1708
+    },
+    {
+      "date": "2026-07-28",
+      "dau": 1732
+    },
+    {
+      "date": "2026-07-29",
+      "dau": 1598
+    },
+    {
+      "date": "2026-07-30",
+      "dau": 1631
+    },
+    {
+      "date": "2026-07-31",
+      "dau": 1492
+    },
+    {
+      "date": "2026-08-01",
+      "dau": 128
+    },
+    {
+      "date": "2026-08-02",
+      "dau": 108
+    },
+    {
+      "date": "2026-08-03",
+      "dau": 1528
+    },
+    {
+      "date": "2026-08-04",
+      "dau": 1528
+    },
+    {
+      "date": "2026-08-05",
+      "dau": 1496
+    },
+    {
+      "date": "2026-08-06",
+      "dau": 1462
+    },
+    {
+      "date": "2026-08-07",
+      "dau": 345
+    },
+    {
+      "date": "2026-08-08",
+      "dau": 122
+    },
+    {
+      "date": "2026-08-09",
+      "dau": 135
+    },
+    {
+      "date": "2026-08-10",
+      "dau": 1454
+    },
+    {
+      "date": "2026-08-11",
+      "dau": 1495
+    },
+    {
+      "date": "2026-08-12",
+      "dau": 1508
+    },
+    {
+      "date": "2026-08-13",
+      "dau": 1437
+    },
+    {
+      "date": "2026-08-14",
+      "dau": 1391
+    },
+    {
+      "date": "2026-08-15",
+      "dau": 1179
+    },
+    {
+      "date": "2026-08-16",
+      "dau": 1108
+    },
+    {
+      "date": "2026-08-17",
+      "dau": 1398
+    },
+    {
+      "date": "2026-08-18",
+      "dau": 1381
+    },
+    {
+      "date": "2026-08-19",
+      "dau": 1406
+    },
+    {
+      "date": "2026-08-20",
+      "dau": 1441
+    },
+    {
+      "date": "2026-08-21",
+      "dau": 1354
+    },
+    {
+      "date": "2026-08-22",
+      "dau": 1094
+    },
+    {
+      "date": "2026-08-23",
+      "dau": 971
+    },
+    {
+      "date": "2026-08-24",
+      "dau": 1240
+    },
+    {
+      "date": "2026-08-25",
+      "dau": 69
+    },
+    {
+      "date": "2026-08-26",
+      "dau": 1236
+    },
+    {
+      "date": "2026-08-27",
+      "dau": 1192
+    },
+    {
+      "date": "2026-08-28",
+      "dau": 1155
+    },
+    {
+      "date": "2026-08-29",
+      "dau": 197
+    },
+    {
+      "date": "2026-08-30",
+      "dau": 129
+    },
+    {
+      "date": "2026-08-31",
+      "dau": 1001
+    },
+    {
+      "date": "2026-09-01",
+      "dau": 941
+    },
+    {
+      "date": "2026-09-02",
+      "dau": 941
+    },
+    {
+      "date": "2026-09-03",
+      "dau": 1187
+    },
+    {
+      "date": "2026-09-04",
+      "dau": 1632
+    },
+    {
+      "date": "2026-09-05",
+      "dau": 1134
+    },
+    {
+      "date": "2026-09-06",
+      "dau": 1113
+    },
+    {
+      "date": "2026-09-07",
+      "dau": 1532
+    },
+    {
+      "date": "2026-09-08",
+      "dau": 1597
+    },
+    {
+      "date": "2026-09-09",
+      "dau": 1331
+    },
+    {
+      "date": "2026-09-10",
+      "dau": 1264
+    },
+    {
+      "date": "2026-09-11",
+      "dau": 1178
+    },
+    {
+      "date": "2026-09-12",
+      "dau": 1046
+    },
+    {
+      "date": "2026-09-13",
+      "dau": 949
+    },
+    {
+      "date": "2026-09-14",
+      "dau": 1340
+    },
+    {
+      "date": "2026-09-15",
+      "dau": 1240
+    },
+    {
+      "date": "2026-09-16",
+      "dau": 1323
+    },
+    {
+      "date": "2026-09-17",
+      "dau": 1173
+    },
+    {
+      "date": "2026-09-18",
+      "dau": 1194
+    },
+    {
+      "date": "2026-09-19",
+      "dau": 1040
+    },
+    {
+      "date": "2026-09-20",
+      "dau": 1017
+    },
+    {
+      "date": "2026-09-21",
+      "dau": 1230
+    },
+    {
+      "date": "2026-09-22",
+      "dau": 1220
+    },
+    {
+      "date": "2026-09-23",
+      "dau": 1207
+    },
+    {
+      "date": "2026-09-24",
+      "dau": 1227
+    },
+    {
+      "date": "2026-09-26",
+      "dau": 977
+    },
+    {
+      "date": "2026-09-27",
+      "dau": 993
+    },
+    {
+      "date": "2026-09-28",
+      "dau": 1302
+    },
+    {
+      "date": "2026-09-29",
+      "dau": 1283
+    },
+    {
+      "date": "2026-09-30",
+      "dau": 1347
+    },
+    {
+      "date": "2026-10-01",
+      "dau": 1345
+    },
+    {
+      "date": "2026-10-02",
+      "dau": 1356
+    },
+    {
+      "date": "2026-10-03",
+      "dau": 1094
+    },
+    {
+      "date": "2026-10-04",
+      "dau": 1064
+    },
+    {
+      "date": "2026-10-05",
+      "dau": 1343
+    },
+    {
+      "date": "2026-10-06",
+      "dau": 1351
+    },
+    {
+      "date": "2026-10-07",
+      "dau": 1163
+    },
+    {
+      "date": "2026-10-08",
+      "dau": 198
+    },
+    {
+      "date": "2026-10-09",
+      "dau": 1284
+    },
+    {
+      "date": "2026-10-10",
+      "dau": 1052
+    },
+    {
+      "date": "2026-10-11",
+      "dau": 1047
+    },
+    {
+      "date": "2026-10-12",
+      "dau": 1352
+    },
+    {
+      "date": "2026-10-13",
+      "dau": 1450
+    },
+    {
+      "date": "2026-10-14",
+      "dau": 1438
+    },
+    {
+      "date": "2026-10-15",
+      "dau": 1434
+    },
+    {
+      "date": "2026-10-16",
+      "dau": 1360
+    },
+    {
+      "date": "2026-10-17",
+      "dau": 1080
+    },
+    {
+      "date": "2026-10-18",
+      "dau": 1057
+    },
+    {
+      "date": "2026-10-19",
+      "dau": 1138
+    },
+    {
+      "date": "2026-10-20",
+      "dau": 1223
+    },
+    {
+      "date": "2026-10-21",
+      "dau": 1310
+    },
+    {
+      "date": "2026-10-22",
+      "dau": 1315
+    },
+    {
+      "date": "2026-10-23",
+      "dau": 313
+    },
+    {
+      "date": "2026-10-24",
+      "dau": 1105
+    },
+    {
+      "date": "2026-10-25",
+      "dau": 1060
+    },
+    {
+      "date": "2026-10-26",
+      "dau": 1307
+    },
+    {
+      "date": "2026-10-27",
+      "dau": 1351
+    },
+    {
+      "date": "2026-10-28",
+      "dau": 1320
+    },
+    {
+      "date": "2026-10-29",
+      "dau": 1266
+    },
+    {
+      "date": "2026-10-30",
+      "dau": 1237
+    },
+    {
+      "date": "2026-10-31",
+      "dau": 1063
+    },
+    {
+      "date": "2026-11-01",
+      "dau": 1051
+    },
+    {
+      "date": "2026-11-02",
+      "dau": 1153
+    },
+    {
+      "date": "2026-11-03",
+      "dau": 1212
+    },
+    {
+      "date": "2026-11-04",
+      "dau": 1267
+    },
+    {
+      "date": "2026-11-05",
+      "dau": 1346
+    },
+    {
+      "date": "2026-11-06",
+      "dau": 1191
+    },
+    {
+      "date": "2026-11-07",
+      "dau": 994
+    },
+    {
+      "date": "2026-11-08",
+      "dau": 942
+    },
+    {
+      "date": "2026-11-09",
+      "dau": 957
+    },
+    {
+      "date": "2026-11-10",
+      "dau": 1164
+    },
+    {
+      "date": "2026-11-11",
+      "dau": 1207
+    },
+    {
+      "date": "2026-11-12",
+      "dau": 364
+    },
+    {
+      "date": "2026-11-13",
+      "dau": 347
+    },
+    {
+      "date": "2026-11-14",
+      "dau": 288
+    },
+    {
+      "date": "2026-11-15",
+      "dau": 872
+    },
+    {
+      "date": "2026-11-16",
+      "dau": 1149
+    },
+    {
+      "date": "2026-11-17",
+      "dau": 1226
+    },
+    {
+      "date": "2026-11-18",
+      "dau": 1143
+    },
+    {
+      "date": "2026-11-19",
+      "dau": 1164
+    },
+    {
+      "date": "2026-11-20",
+      "dau": 1110
+    },
+    {
+      "date": "2026-11-21",
+      "dau": 899
+    },
+    {
+      "date": "2026-11-22",
+      "dau": 928
+    },
+    {
+      "date": "2026-11-23",
+      "dau": 1116
+    },
+    {
+      "date": "2026-11-24",
+      "dau": 967
+    },
+    {
+      "date": "2026-11-25",
+      "dau": 1234
+    },
+    {
+      "date": "2026-11-26",
+      "dau": 1213
+    },
+    {
+      "date": "2026-11-27",
+      "dau": 1072
+    },
+    {
+      "date": "2026-11-28",
+      "dau": 962
+    },
+    {
+      "date": "2026-11-29",
+      "dau": 798
+    },
+    {
+      "date": "2026-11-30",
+      "dau": 1178
+    }
+  ],
+  "dauByProduct": [
+    {
+      "date": "2025-12-01",
+      "MChat": 11,
+      "MCRM": 118,
+      "MMAP": 2282,
+      "MLAND": 151
+    },
+    {
+      "date": "2025-12-02",
+      "MChat": 9,
+      "MCRM": 112,
+      "MMAP": 2352,
+      "MLAND": 153
+    },
+    {
+      "date": "2025-12-03",
+      "MChat": 10,
+      "MCRM": 127,
+      "MMAP": 2351,
+      "MLAND": 158
+    },
+    {
+      "date": "2025-12-04",
+      "MChat": 4,
+      "MCRM": 125,
+      "MMAP": 2272,
+      "MLAND": 142
+    },
+    {
+      "date": "2025-12-05",
+      "MChat": 6,
+      "MCRM": 103,
+      "MMAP": 2204,
+      "MLAND": 154
+    },
+    {
+      "date": "2025-12-06",
+      "MChat": 10,
+      "MCRM": 76,
+      "MMAP": 1870,
+      "MLAND": 108
+    },
+    {
+      "date": "2025-12-07",
+      "MChat": 5,
+      "MCRM": 69,
+      "MMAP": 1778,
+      "MLAND": 70
+    },
+    {
+      "date": "2025-12-08",
+      "MChat": 5,
+      "MCRM": 111,
+      "MMAP": 2279,
+      "MLAND": 156
+    },
+    {
+      "date": "2025-12-09",
+      "MChat": 8,
+      "MCRM": 77,
+      "MMAP": 2299,
+      "MLAND": 155
+    },
+    {
+      "date": "2025-12-10",
+      "MChat": 6,
+      "MCRM": 83,
+      "MMAP": 2330,
+      "MLAND": 142
+    },
+    {
+      "date": "2025-12-11",
+      "MChat": 9,
+      "MCRM": 95,
+      "MMAP": 2410,
+      "MLAND": 149
+    },
+    {
+      "date": "2025-12-12",
+      "MChat": 6,
+      "MCRM": 99,
+      "MMAP": 2412,
+      "MLAND": 133
+    },
+    {
+      "date": "2025-12-13",
+      "MChat": 6,
+      "MCRM": 72,
+      "MMAP": 1930,
+      "MLAND": 93
+    },
+    {
+      "date": "2025-12-14",
+      "MChat": 6,
+      "MCRM": 57,
+      "MMAP": 1904,
+      "MLAND": 62
+    },
+    {
+      "date": "2025-12-15",
+      "MChat": 12,
+      "MCRM": 114,
+      "MMAP": 2456,
+      "MLAND": 129
+    },
+    {
+      "date": "2025-12-16",
+      "MChat": 8,
+      "MCRM": 96,
+      "MMAP": 2504,
+      "MLAND": 159
+    },
+    {
+      "date": "2025-12-17",
+      "MChat": 17,
+      "MCRM": 116,
+      "MMAP": 2554,
+      "MLAND": 145
+    },
+    {
+      "date": "2025-12-18",
+      "MChat": 10,
+      "MCRM": 121,
+      "MMAP": 2739,
+      "MLAND": 131
+    },
+    {
+      "date": "2025-12-19",
+      "MChat": 10,
+      "MCRM": 97,
+      "MMAP": 2814,
+      "MLAND": 120
+    },
+    {
+      "date": "2025-12-20",
+      "MChat": 7,
+      "MCRM": 110,
+      "MMAP": 2065,
+      "MLAND": 91
+    },
+    {
+      "date": "2025-12-21",
+      "MChat": 8,
+      "MCRM": 64,
+      "MMAP": 2245,
+      "MLAND": 61
+    },
+    {
+      "date": "2025-12-22",
+      "MChat": 10,
+      "MCRM": 112,
+      "MMAP": 2794,
+      "MLAND": 137
+    },
+    {
+      "date": "2025-12-23",
+      "MChat": 5,
+      "MCRM": 100,
+      "MMAP": 2594,
+      "MLAND": 145
+    },
+    {
+      "date": "2025-12-24",
+      "MChat": 7,
+      "MCRM": 97,
+      "MMAP": 2723,
+      "MLAND": 129
+    },
+    {
+      "date": "2025-12-25",
+      "MChat": 11,
+      "MCRM": 109,
+      "MMAP": 2687,
+      "MLAND": 136
+    },
+    {
+      "date": "2025-12-26",
+      "MChat": 6,
+      "MCRM": 81,
+      "MMAP": 2464,
+      "MLAND": 130
+    },
+    {
+      "date": "2025-12-27",
+      "MChat": 7,
+      "MCRM": 87,
+      "MMAP": 2207,
+      "MLAND": 75
+    },
+    {
+      "date": "2025-12-28",
+      "MChat": 11,
+      "MCRM": 84,
+      "MMAP": 1963,
+      "MLAND": 50
+    },
+    {
+      "date": "2025-12-29",
+      "MChat": 21,
+      "MCRM": 116,
+      "MMAP": 2476,
+      "MLAND": 143
+    },
+    {
+      "date": "2025-12-30",
+      "MChat": 15,
+      "MCRM": 103,
+      "MMAP": 2300,
+      "MLAND": 142
+    },
+    {
+      "date": "2025-12-31",
+      "MChat": 14,
+      "MCRM": 104,
+      "MMAP": 2239,
+      "MLAND": 119
+    },
+    {
+      "date": "2026-01-01",
+      "MChat": 9,
+      "MCRM": 63,
+      "MMAP": 1485,
+      "MLAND": 47
+    },
+    {
+      "date": "2026-01-02",
+      "MChat": 8,
+      "MCRM": 56,
+      "MMAP": 1535,
+      "MLAND": 87
+    },
+    {
+      "date": "2026-01-03",
+      "MChat": 8,
+      "MCRM": 54,
+      "MMAP": 1553,
+      "MLAND": 68
+    },
+    {
+      "date": "2026-01-04",
+      "MChat": 7,
+      "MCRM": 47,
+      "MMAP": 1680,
+      "MLAND": 63
+    },
+    {
+      "date": "2026-01-05",
+      "MChat": 6,
+      "MCRM": 92,
+      "MMAP": 2228,
+      "MLAND": 141
+    },
+    {
+      "date": "2026-01-06",
+      "MChat": 5,
+      "MCRM": 95,
+      "MMAP": 2140,
+      "MLAND": 145
+    },
+    {
+      "date": "2026-01-07",
+      "MChat": 6,
+      "MCRM": 88,
+      "MMAP": 2168,
+      "MLAND": 121
+    },
+    {
+      "date": "2026-01-08",
+      "MChat": 11,
+      "MCRM": 90,
+      "MMAP": 2168,
+      "MLAND": 131
+    },
+    {
+      "date": "2026-01-09",
+      "MChat": 12,
+      "MCRM": 90,
+      "MMAP": 2092,
+      "MLAND": 129
+    },
+    {
+      "date": "2026-01-10",
+      "MChat": 6,
+      "MCRM": 98,
+      "MMAP": 1971,
+      "MLAND": 108
+    },
+    {
+      "date": "2026-01-11",
+      "MChat": 9,
+      "MCRM": 63,
+      "MMAP": 1740,
+      "MLAND": 61
+    },
+    {
+      "date": "2026-01-12",
+      "MChat": 12,
+      "MCRM": 117,
+      "MMAP": 2245,
+      "MLAND": 130
+    },
+    {
+      "date": "2026-01-13",
+      "MChat": 8,
+      "MCRM": 94,
+      "MMAP": 2269,
+      "MLAND": 132
+    },
+    {
+      "date": "2026-01-14",
+      "MChat": 15,
+      "MCRM": 113,
+      "MMAP": 2579,
+      "MLAND": 118
+    },
+    {
+      "date": "2026-01-15",
+      "MChat": 18,
+      "MCRM": 113,
+      "MMAP": 2453,
+      "MLAND": 123
+    },
+    {
+      "date": "2026-01-16",
+      "MChat": 15,
+      "MCRM": 99,
+      "MMAP": 2536,
+      "MLAND": 96
+    },
+    {
+      "date": "2026-01-17",
+      "MChat": 9,
+      "MCRM": 89,
+      "MMAP": 1824,
+      "MLAND": 76
+    },
+    {
+      "date": "2026-01-18",
+      "MChat": 12,
+      "MCRM": 86,
+      "MMAP": 1693,
+      "MLAND": 58
+    },
+    {
+      "date": "2026-01-19",
+      "MChat": 9,
+      "MCRM": 91,
+      "MMAP": 2124,
+      "MLAND": 132
+    },
+    {
+      "date": "2026-01-20",
+      "MChat": 8,
+      "MCRM": 95,
+      "MMAP": 2133,
+      "MLAND": 119
+    },
+    {
+      "date": "2026-01-21",
+      "MChat": 9,
+      "MCRM": 111,
+      "MMAP": 2241,
+      "MLAND": 125
+    },
+    {
+      "date": "2026-01-22",
+      "MChat": 7,
+      "MCRM": 96,
+      "MMAP": 2313,
+      "MLAND": 124
+    },
+    {
+      "date": "2026-01-23",
+      "MChat": 5,
+      "MCRM": 87,
+      "MMAP": 2172,
+      "MLAND": 125
+    },
+    {
+      "date": "2026-01-24",
+      "MChat": 8,
+      "MCRM": 60,
+      "MMAP": 1539,
+      "MLAND": 71
+    },
+    {
+      "date": "2026-01-25",
+      "MChat": 10,
+      "MCRM": 58,
+      "MMAP": 1544,
+      "MLAND": 53
+    },
+    {
+      "date": "2026-01-26",
+      "MChat": 7,
+      "MCRM": 92,
+      "MMAP": 2233,
+      "MLAND": 104
+    },
+    {
+      "date": "2026-01-27",
+      "MChat": 7,
+      "MCRM": 76,
+      "MMAP": 2336,
+      "MLAND": 109
+    },
+    {
+      "date": "2026-01-28",
+      "MChat": 7,
+      "MCRM": 83,
+      "MMAP": 2533,
+      "MLAND": 102
+    },
+    {
+      "date": "2026-01-29",
+      "MChat": 11,
+      "MCRM": 81,
+      "MMAP": 2307,
+      "MLAND": 96
+    },
+    {
+      "date": "2026-01-30",
+      "MChat": 6,
+      "MCRM": 73,
+      "MMAP": 2134,
+      "MLAND": 65
+    },
+    {
+      "date": "2026-01-31",
+      "MChat": 7,
+      "MCRM": 43,
+      "MMAP": 1511,
+      "MLAND": 63
+    },
+    {
+      "date": "2026-02-01",
+      "MChat": 0,
+      "MCRM": 44,
+      "MMAP": 1433,
+      "MLAND": 39
+    },
+    {
+      "date": "2026-02-02",
+      "MChat": 10,
+      "MCRM": 70,
+      "MMAP": 1782,
+      "MLAND": 88
+    },
+    {
+      "date": "2026-02-03",
+      "MChat": 9,
+      "MCRM": 74,
+      "MMAP": 1863,
+      "MLAND": 73
+    },
+    {
+      "date": "2026-02-04",
+      "MChat": 8,
+      "MCRM": 57,
+      "MMAP": 1802,
+      "MLAND": 76
+    },
+    {
+      "date": "2026-02-05",
+      "MChat": 9,
+      "MCRM": 49,
+      "MMAP": 1729,
+      "MLAND": 79
+    },
+    {
+      "date": "2026-02-06",
+      "MChat": 10,
+      "MCRM": 57,
+      "MMAP": 1586,
+      "MLAND": 69
+    },
+    {
+      "date": "2026-02-07",
+      "MChat": 8,
+      "MCRM": 43,
+      "MMAP": 1482,
+      "MLAND": 39
+    },
+    {
+      "date": "2026-02-08",
+      "MChat": 6,
+      "MCRM": 30,
+      "MMAP": 1073,
+      "MLAND": 30
+    },
+    {
+      "date": "2026-02-09",
+      "MChat": 7,
+      "MCRM": 46,
+      "MMAP": 1620,
+      "MLAND": 49
+    },
+    {
+      "date": "2026-02-10",
+      "MChat": 9,
+      "MCRM": 37,
+      "MMAP": 1522,
+      "MLAND": 49
+    },
+    {
+      "date": "2026-02-11",
+      "MChat": 7,
+      "MCRM": 52,
+      "MMAP": 1419,
+      "MLAND": 46
+    },
+    {
+      "date": "2026-02-12",
+      "MChat": 7,
+      "MCRM": 41,
+      "MMAP": 1293,
+      "MLAND": 35
+    },
+    {
+      "date": "2026-02-13",
+      "MChat": 6,
+      "MCRM": 27,
+      "MMAP": 1027,
+      "MLAND": 31
+    },
+    {
+      "date": "2026-02-14",
+      "MChat": 5,
+      "MCRM": 20,
+      "MMAP": 885,
+      "MLAND": 17
+    },
+    {
+      "date": "2026-02-15",
+      "MChat": 4,
+      "MCRM": 23,
+      "MMAP": 811,
+      "MLAND": 9
+    },
+    {
+      "date": "2026-02-16",
+      "MChat": 8,
+      "MCRM": 14,
+      "MMAP": 872,
+      "MLAND": 12
+    },
+    {
+      "date": "2026-02-17",
+      "MChat": 4,
+      "MCRM": 27,
+      "MMAP": 1095,
+      "MLAND": 10
+    },
+    {
+      "date": "2026-02-18",
+      "MChat": 6,
+      "MCRM": 20,
+      "MMAP": 956,
+      "MLAND": 10
+    },
+    {
+      "date": "2026-02-19",
+      "MChat": 6,
+      "MCRM": 21,
+      "MMAP": 1017,
+      "MLAND": 10
+    },
+    {
+      "date": "2026-02-20",
+      "MChat": 9,
+      "MCRM": 26,
+      "MMAP": 1001,
+      "MLAND": 17
+    },
+    {
+      "date": "2026-02-21",
+      "MChat": 9,
+      "MCRM": 28,
+      "MMAP": 1123,
+      "MLAND": 17
+    },
+    {
+      "date": "2026-02-22",
+      "MChat": 9,
+      "MCRM": 29,
+      "MMAP": 1131,
+      "MLAND": 28
+    },
+    {
+      "date": "2026-02-23",
+      "MChat": 7,
+      "MCRM": 43,
+      "MMAP": 1621,
+      "MLAND": 43
+    },
+    {
+      "date": "2026-02-24",
+      "MChat": 6,
+      "MCRM": 40,
+      "MMAP": 1607,
+      "MLAND": 60
+    },
+    {
+      "date": "2026-02-25",
+      "MChat": 4,
+      "MCRM": 64,
+      "MMAP": 1830,
+      "MLAND": 63
+    },
+    {
+      "date": "2026-02-26",
+      "MChat": 3,
+      "MCRM": 67,
+      "MMAP": 1843,
+      "MLAND": 66
+    },
+    {
+      "date": "2026-02-27",
+      "MChat": 10,
+      "MCRM": 86,
+      "MMAP": 2117,
+      "MLAND": 84
+    },
+    {
+      "date": "2026-02-28",
+      "MChat": 5,
+      "MCRM": 66,
+      "MMAP": 1623,
+      "MLAND": 63
+    },
+    {
+      "date": "2026-03-01",
+      "MChat": 13,
+      "MCRM": 70,
+      "MMAP": 1436,
+      "MLAND": 54
+    },
+    {
+      "date": "2026-03-02",
+      "MChat": 5,
+      "MCRM": 97,
+      "MMAP": 1921,
+      "MLAND": 107
+    },
+    {
+      "date": "2026-03-03",
+      "MChat": 9,
+      "MCRM": 90,
+      "MMAP": 1844,
+      "MLAND": 101
+    },
+    {
+      "date": "2026-03-04",
+      "MChat": 9,
+      "MCRM": 101,
+      "MMAP": 1985,
+      "MLAND": 99
+    },
+    {
+      "date": "2026-03-05",
+      "MChat": 8,
+      "MCRM": 88,
+      "MMAP": 2351,
+      "MLAND": 132
+    },
+    {
+      "date": "2026-03-06",
+      "MChat": 10,
+      "MCRM": 74,
+      "MMAP": 2245,
+      "MLAND": 113
+    },
+    {
+      "date": "2026-03-07",
+      "MChat": 5,
+      "MCRM": 79,
+      "MMAP": 1914,
+      "MLAND": 88
+    },
+    {
+      "date": "2026-03-08",
+      "MChat": 8,
+      "MCRM": 64,
+      "MMAP": 1545,
+      "MLAND": 49
+    },
+    {
+      "date": "2026-03-09",
+      "MChat": 6,
+      "MCRM": 93,
+      "MMAP": 2114,
+      "MLAND": 134
+    },
+    {
+      "date": "2026-03-10",
+      "MChat": 7,
+      "MCRM": 88,
+      "MMAP": 2437,
+      "MLAND": 148
+    },
+    {
+      "date": "2026-03-11",
+      "MChat": 8,
+      "MCRM": 91,
+      "MMAP": 2389,
+      "MLAND": 151
+    },
+    {
+      "date": "2026-03-12",
+      "MChat": 5,
+      "MCRM": 88,
+      "MMAP": 2354,
+      "MLAND": 147
+    },
+    {
+      "date": "2026-03-13",
+      "MChat": 13,
+      "MCRM": 94,
+      "MMAP": 2278,
+      "MLAND": 143
+    },
+    {
+      "date": "2026-03-14",
+      "MChat": 9,
+      "MCRM": 73,
+      "MMAP": 1904,
+      "MLAND": 109
+    },
+    {
+      "date": "2026-03-15",
+      "MChat": 8,
+      "MCRM": 72,
+      "MMAP": 1792,
+      "MLAND": 67
+    },
+    {
+      "date": "2026-03-16",
+      "MChat": 6,
+      "MCRM": 97,
+      "MMAP": 2218,
+      "MLAND": 144
+    },
+    {
+      "date": "2026-03-17",
+      "MChat": 9,
+      "MCRM": 88,
+      "MMAP": 2217,
+      "MLAND": 154
+    },
+    {
+      "date": "2026-03-18",
+      "MChat": 6,
+      "MCRM": 90,
+      "MMAP": 2376,
+      "MLAND": 129
+    },
+    {
+      "date": "2026-03-19",
+      "MChat": 14,
+      "MCRM": 106,
+      "MMAP": 2262,
+      "MLAND": 138
+    },
+    {
+      "date": "2026-03-20",
+      "MChat": 7,
+      "MCRM": 98,
+      "MMAP": 2091,
+      "MLAND": 145
+    },
+    {
+      "date": "2026-03-21",
+      "MChat": 0,
+      "MCRM": 0,
+      "MMAP": 1892,
+      "MLAND": 77
+    },
+    {
+      "date": "2026-03-22",
+      "MChat": 0,
+      "MCRM": 71,
+      "MMAP": 1720,
+      "MLAND": 50
+    },
+    {
+      "date": "2026-03-23",
+      "MChat": 11,
+      "MCRM": 113,
+      "MMAP": 2261,
+      "MLAND": 163
+    },
+    {
+      "date": "2026-03-24",
+      "MChat": 10,
+      "MCRM": 125,
+      "MMAP": 2327,
+      "MLAND": 173
+    },
+    {
+      "date": "2026-03-25",
+      "MChat": 4,
+      "MCRM": 105,
+      "MMAP": 2344,
+      "MLAND": 156
+    },
+    {
+      "date": "2026-03-26",
+      "MChat": 7,
+      "MCRM": 106,
+      "MMAP": 2186,
+      "MLAND": 138
+    },
+    {
+      "date": "2026-03-27",
+      "MChat": 10,
+      "MCRM": 127,
+      "MMAP": 2142,
+      "MLAND": 135
+    },
+    {
+      "date": "2026-03-28",
+      "MChat": 12,
+      "MCRM": 86,
+      "MMAP": 1814,
+      "MLAND": 82
+    },
+    {
+      "date": "2026-03-29",
+      "MChat": 8,
+      "MCRM": 70,
+      "MMAP": 1658,
+      "MLAND": 43
+    },
+    {
+      "date": "2026-03-30",
+      "MChat": 7,
+      "MCRM": 109,
+      "MMAP": 2170,
+      "MLAND": 141
+    },
+    {
+      "date": "2026-03-31",
+      "MChat": 9,
+      "MCRM": 103,
+      "MMAP": 2194,
+      "MLAND": 136
+    },
+    {
+      "date": "2026-04-01",
+      "MChat": 9,
+      "MCRM": 114,
+      "MMAP": 2113,
+      "MLAND": 149
+    },
+    {
+      "date": "2026-04-02",
+      "MChat": 7,
+      "MCRM": 106,
+      "MMAP": 2145,
+      "MLAND": 124
+    },
+    {
+      "date": "2026-04-03",
+      "MChat": 6,
+      "MCRM": 95,
+      "MMAP": 2012,
+      "MLAND": 160
+    },
+    {
+      "date": "2026-04-04",
+      "MChat": 11,
+      "MCRM": 88,
+      "MMAP": 1731,
+      "MLAND": 80
+    },
+    {
+      "date": "2026-04-05",
+      "MChat": 10,
+      "MCRM": 69,
+      "MMAP": 1594,
+      "MLAND": 63
+    },
+    {
+      "date": "2026-04-06",
+      "MChat": 7,
+      "MCRM": 126,
+      "MMAP": 2199,
+      "MLAND": 150
+    },
+    {
+      "date": "2026-04-07",
+      "MChat": 12,
+      "MCRM": 112,
+      "MMAP": 1941,
+      "MLAND": 174
+    },
+    {
+      "date": "2026-04-08",
+      "MChat": 11,
+      "MCRM": 107,
+      "MMAP": 1917,
+      "MLAND": 158
+    },
+    {
+      "date": "2026-04-09",
+      "MChat": 13,
+      "MCRM": 115,
+      "MMAP": 1838,
+      "MLAND": 166
+    },
+    {
+      "date": "2026-04-10",
+      "MChat": 12,
+      "MCRM": 126,
+      "MMAP": 1878,
+      "MLAND": 167
+    },
+    {
+      "date": "2026-04-11",
+      "MChat": 8,
+      "MCRM": 91,
+      "MMAP": 1684,
+      "MLAND": 91
+    },
+    {
+      "date": "2026-04-12",
+      "MChat": 5,
+      "MCRM": 77,
+      "MMAP": 1388,
+      "MLAND": 67
+    },
+    {
+      "date": "2026-04-13",
+      "MChat": 13,
+      "MCRM": 132,
+      "MMAP": 1929,
+      "MLAND": 163
+    },
+    {
+      "date": "2026-04-14",
+      "MChat": 14,
+      "MCRM": 126,
+      "MMAP": 1905,
+      "MLAND": 173
+    },
+    {
+      "date": "2026-04-15",
+      "MChat": 14,
+      "MCRM": 110,
+      "MMAP": 1976,
+      "MLAND": 157
+    },
+    {
+      "date": "2026-04-16",
+      "MChat": 12,
+      "MCRM": 103,
+      "MMAP": 2140,
+      "MLAND": 132
+    },
+    {
+      "date": "2026-04-17",
+      "MChat": 12,
+      "MCRM": 106,
+      "MMAP": 1816,
+      "MLAND": 131
+    },
+    {
+      "date": "2026-04-18",
+      "MChat": 11,
+      "MCRM": 100,
+      "MMAP": 1703,
+      "MLAND": 98
+    },
+    {
+      "date": "2026-04-19",
+      "MChat": 17,
+      "MCRM": 78,
+      "MMAP": 1588,
+      "MLAND": 60
+    },
+    {
+      "date": "2026-04-20",
+      "MChat": 9,
+      "MCRM": 126,
+      "MMAP": 2216,
+      "MLAND": 144
+    },
+    {
+      "date": "2026-04-21",
+      "MChat": 12,
+      "MCRM": 132,
+      "MMAP": 2271,
+      "MLAND": 134
+    },
+    {
+      "date": "2026-04-22",
+      "MChat": 15,
+      "MCRM": 111,
+      "MMAP": 1915,
+      "MLAND": 149
+    },
+    {
+      "date": "2026-04-23",
+      "MChat": 7,
+      "MCRM": 108,
+      "MMAP": 2057,
+      "MLAND": 157
+    },
+    {
+      "date": "2026-04-24",
+      "MChat": 12,
+      "MCRM": 105,
+      "MMAP": 2028,
+      "MLAND": 147
+    },
+    {
+      "date": "2026-04-25",
+      "MChat": 10,
+      "MCRM": 95,
+      "MMAP": 1745,
+      "MLAND": 80
+    },
+    {
+      "date": "2026-04-26",
+      "MChat": 7,
+      "MCRM": 75,
+      "MMAP": 1741,
+      "MLAND": 46
+    },
+    {
+      "date": "2026-04-27",
+      "MChat": 11,
+      "MCRM": 71,
+      "MMAP": 1659,
+      "MLAND": 74
+    },
+    {
+      "date": "2026-04-28",
+      "MChat": 10,
+      "MCRM": 79,
+      "MMAP": 1908,
+      "MLAND": 134
+    },
+    {
+      "date": "2026-04-29",
+      "MChat": 5,
+      "MCRM": 80,
+      "MMAP": 1802,
+      "MLAND": 105
+    },
+    {
+      "date": "2026-04-30",
+      "MChat": 10,
+      "MCRM": 47,
+      "MMAP": 1422,
+      "MLAND": 51
+    },
+    {
+      "date": "2026-05-01",
+      "MChat": 4,
+      "MCRM": 57,
+      "MMAP": 1465,
+      "MLAND": 47
+    },
+    {
+      "date": "2026-05-02",
+      "MChat": 9,
+      "MCRM": 68,
+      "MMAP": 1512,
+      "MLAND": 63
+    },
+    {
+      "date": "2026-05-03",
+      "MChat": 8,
+      "MCRM": 65,
+      "MMAP": 1468,
+      "MLAND": 57
+    },
+    {
+      "date": "2026-05-04",
+      "MChat": 10,
+      "MCRM": 110,
+      "MMAP": 2223,
+      "MLAND": 142
+    },
+    {
+      "date": "2026-05-05",
+      "MChat": 13,
+      "MCRM": 87,
+      "MMAP": 1869,
+      "MLAND": 144
+    },
+    {
+      "date": "2026-05-06",
+      "MChat": 12,
+      "MCRM": 82,
+      "MMAP": 1994,
+      "MLAND": 110
+    },
+    {
+      "date": "2026-05-07",
+      "MChat": 8,
+      "MCRM": 79,
+      "MMAP": 2100,
+      "MLAND": 102
+    },
+    {
+      "date": "2026-05-08",
+      "MChat": 5,
+      "MCRM": 110,
+      "MMAP": 2028,
+      "MLAND": 111
+    },
+    {
+      "date": "2026-05-09",
+      "MChat": 8,
+      "MCRM": 81,
+      "MMAP": 1940,
+      "MLAND": 89
+    },
+    {
+      "date": "2026-05-10",
+      "MChat": 7,
+      "MCRM": 55,
+      "MMAP": 1877,
+      "MLAND": 57
+    },
+    {
+      "date": "2026-05-11",
+      "MChat": 10,
+      "MCRM": 94,
+      "MMAP": 2265,
+      "MLAND": 133
+    },
+    {
+      "date": "2026-05-12",
+      "MChat": 10,
+      "MCRM": 90,
+      "MMAP": 2321,
+      "MLAND": 139
+    },
+    {
+      "date": "2026-05-13",
+      "MChat": 10,
+      "MCRM": 92,
+      "MMAP": 2329,
+      "MLAND": 113
+    },
+    {
+      "date": "2026-05-14",
+      "MChat": 9,
+      "MCRM": 96,
+      "MMAP": 2254,
+      "MLAND": 119
+    },
+    {
+      "date": "2026-05-15",
+      "MChat": 10,
+      "MCRM": 121,
+      "MMAP": 2273,
+      "MLAND": 137
+    },
+    {
+      "date": "2026-05-16",
+      "MChat": 7,
+      "MCRM": 91,
+      "MMAP": 1939,
+      "MLAND": 91
+    },
+    {
+      "date": "2026-05-17",
+      "MChat": 9,
+      "MCRM": 69,
+      "MMAP": 1824,
+      "MLAND": 52
+    },
+    {
+      "date": "2026-05-18",
+      "MChat": 7,
+      "MCRM": 105,
+      "MMAP": 2651,
+      "MLAND": 127
+    },
+    {
+      "date": "2026-05-19",
+      "MChat": 6,
+      "MCRM": 107,
+      "MMAP": 2376,
+      "MLAND": 138
+    },
+    {
+      "date": "2026-05-20",
+      "MChat": 8,
+      "MCRM": 85,
+      "MMAP": 2283,
+      "MLAND": 148
+    },
+    {
+      "date": "2026-05-21",
+      "MChat": 9,
+      "MCRM": 99,
+      "MMAP": 2284,
+      "MLAND": 122
+    },
+    {
+      "date": "2026-05-22",
+      "MChat": 0,
+      "MCRM": 95,
+      "MMAP": 2137,
+      "MLAND": 131
+    },
+    {
+      "date": "2026-05-23",
+      "MChat": 9,
+      "MCRM": 84,
+      "MMAP": 1965,
+      "MLAND": 84
+    },
+    {
+      "date": "2026-05-24",
+      "MChat": 9,
+      "MCRM": 66,
+      "MMAP": 1759,
+      "MLAND": 58
+    },
+    {
+      "date": "2026-05-25",
+      "MChat": 4,
+      "MCRM": 96,
+      "MMAP": 1911,
+      "MLAND": 136
+    },
+    {
+      "date": "2026-05-26",
+      "MChat": 4,
+      "MCRM": 88,
+      "MMAP": 1825,
+      "MLAND": 140
+    },
+    {
+      "date": "2026-05-27",
+      "MChat": 13,
+      "MCRM": 92,
+      "MMAP": 1877,
+      "MLAND": 153
+    },
+    {
+      "date": "2026-05-28",
+      "MChat": 5,
+      "MCRM": 74,
+      "MMAP": 1864,
+      "MLAND": 146
+    },
+    {
+      "date": "2026-05-29",
+      "MChat": 7,
+      "MCRM": 84,
+      "MMAP": 2055,
+      "MLAND": 133
+    },
+    {
+      "date": "2026-05-30",
+      "MChat": 13,
+      "MCRM": 75,
+      "MMAP": 1768,
+      "MLAND": 81
+    },
+    {
+      "date": "2026-05-31",
+      "MChat": 7,
+      "MCRM": 55,
+      "MMAP": 1683,
+      "MLAND": 54
+    },
+    {
+      "date": "2026-06-01",
+      "MChat": 1,
+      "MCRM": 6,
+      "MMAP": 44,
+      "MLAND": 0
+    },
+    {
+      "date": "2026-06-02",
+      "MChat": 16,
+      "MCRM": 80,
+      "MMAP": 1936,
+      "MLAND": 152
+    },
+    {
+      "date": "2026-06-03",
+      "MChat": 8,
+      "MCRM": 81,
+      "MMAP": 1968,
+      "MLAND": 131
+    },
+    {
+      "date": "2026-06-04",
+      "MChat": 12,
+      "MCRM": 82,
+      "MMAP": 1993,
+      "MLAND": 158
+    },
+    {
+      "date": "2026-06-05",
+      "MChat": 8,
+      "MCRM": 73,
+      "MMAP": 1927,
+      "MLAND": 139
+    },
+    {
+      "date": "2026-06-06",
+      "MChat": 5,
+      "MCRM": 68,
+      "MMAP": 1661,
+      "MLAND": 89
+    },
+    {
+      "date": "2026-06-07",
+      "MChat": 8,
+      "MCRM": 52,
+      "MMAP": 1695,
+      "MLAND": 69
+    },
+    {
+      "date": "2026-06-08",
+      "MChat": 0,
+      "MCRM": 78,
+      "MMAP": 1788,
+      "MLAND": 139
+    },
+    {
+      "date": "2026-06-09",
+      "MChat": 10,
+      "MCRM": 76,
+      "MMAP": 1771,
+      "MLAND": 123
+    },
+    {
+      "date": "2026-06-10",
+      "MChat": 0,
+      "MCRM": 65,
+      "MMAP": 1806,
+      "MLAND": 1
+    },
+    {
+      "date": "2026-06-11",
+      "MChat": 7,
+      "MCRM": 77,
+      "MMAP": 1811,
+      "MLAND": 134
+    },
+    {
+      "date": "2026-06-12",
+      "MChat": 13,
+      "MCRM": 68,
+      "MMAP": 1654,
+      "MLAND": 130
+    },
+    {
+      "date": "2026-06-13",
+      "MChat": 11,
+      "MCRM": 67,
+      "MMAP": 1629,
+      "MLAND": 90
+    },
+    {
+      "date": "2026-06-14",
+      "MChat": 8,
+      "MCRM": 49,
+      "MMAP": 1484,
+      "MLAND": 55
+    },
+    {
+      "date": "2026-06-15",
+      "MChat": 8,
+      "MCRM": 85,
+      "MMAP": 2096,
+      "MLAND": 127
+    },
+    {
+      "date": "2026-06-16",
+      "MChat": 8,
+      "MCRM": 84,
+      "MMAP": 1739,
+      "MLAND": 125
+    },
+    {
+      "date": "2026-06-17",
+      "MChat": 8,
+      "MCRM": 70,
+      "MMAP": 1789,
+      "MLAND": 127
+    },
+    {
+      "date": "2026-06-18",
+      "MChat": 7,
+      "MCRM": 71,
+      "MMAP": 1702,
+      "MLAND": 127
+    },
+    {
+      "date": "2026-06-20",
+      "MChat": 9,
+      "MCRM": 63,
+      "MMAP": 1365,
+      "MLAND": 83
+    },
+    {
+      "date": "2026-06-21",
+      "MChat": 9,
+      "MCRM": 59,
+      "MMAP": 1385,
+      "MLAND": 40
+    },
+    {
+      "date": "2026-06-22",
+      "MChat": 9,
+      "MCRM": 77,
+      "MMAP": 1652,
+      "MLAND": 124
+    },
+    {
+      "date": "2026-06-23",
+      "MChat": 11,
+      "MCRM": 71,
+      "MMAP": 1557,
+      "MLAND": 117
+    },
+    {
+      "date": "2026-06-24",
+      "MChat": 7,
+      "MCRM": 94,
+      "MMAP": 1578,
+      "MLAND": 118
+    },
+    {
+      "date": "2026-06-25",
+      "MChat": 7,
+      "MCRM": 0,
+      "MMAP": 1385,
+      "MLAND": 145
+    },
+    {
+      "date": "2026-06-26",
+      "MChat": 9,
+      "MCRM": 66,
+      "MMAP": 1528,
+      "MLAND": 130
+    },
+    {
+      "date": "2026-06-27",
+      "MChat": 7,
+      "MCRM": 69,
+      "MMAP": 1385,
+      "MLAND": 91
+    },
+    {
+      "date": "2026-06-28",
+      "MChat": 6,
+      "MCRM": 49,
+      "MMAP": 1348,
+      "MLAND": 74
+    },
+    {
+      "date": "2026-06-29",
+      "MChat": 0,
+      "MCRM": 83,
+      "MMAP": 2391,
+      "MLAND": 134
+    },
+    {
+      "date": "2026-06-30",
+      "MChat": 8,
+      "MCRM": 84,
+      "MMAP": 2256,
+      "MLAND": 135
+    },
+    {
+      "date": "2026-07-01",
+      "MChat": 12,
+      "MCRM": 94,
+      "MMAP": 2079,
+      "MLAND": 143
+    },
+    {
+      "date": "2026-07-02",
+      "MChat": 11,
+      "MCRM": 90,
+      "MMAP": 172,
+      "MLAND": 14
+    },
+    {
+      "date": "2026-07-03",
+      "MChat": 7,
+      "MCRM": 88,
+      "MMAP": 1732,
+      "MLAND": 130
+    },
+    {
+      "date": "2026-07-04",
+      "MChat": 7,
+      "MCRM": 64,
+      "MMAP": 1430,
+      "MLAND": 93
+    },
+    {
+      "date": "2026-07-05",
+      "MChat": 0,
+      "MCRM": 0,
+      "MMAP": 1294,
+      "MLAND": 0
+    },
+    {
+      "date": "2026-07-08",
+      "MChat": 0,
+      "MCRM": 0,
+      "MMAP": 119,
+      "MLAND": 0
+    },
+    {
+      "date": "2026-07-09",
+      "MChat": 0,
+      "MCRM": 0,
+      "MMAP": 139,
+      "MLAND": 0
+    },
+    {
+      "date": "2026-07-10",
+      "MChat": 0,
+      "MCRM": 0,
+      "MMAP": 350,
+      "MLAND": 12
+    },
+    {
+      "date": "2026-07-11",
+      "MChat": 0,
+      "MCRM": 0,
+      "MMAP": 80,
+      "MLAND": 0
+    },
+    {
+      "date": "2026-07-12",
+      "MChat": 0,
+      "MCRM": 0,
+      "MMAP": 88,
+      "MLAND": 0
+    },
+    {
+      "date": "2026-07-13",
+      "MChat": 8,
+      "MCRM": 80,
+      "MMAP": 1592,
+      "MLAND": 121
+    },
+    {
+      "date": "2026-07-14",
+      "MChat": 11,
+      "MCRM": 70,
+      "MMAP": 1635,
+      "MLAND": 130
+    },
+    {
+      "date": "2026-07-15",
+      "MChat": 12,
+      "MCRM": 76,
+      "MMAP": 1630,
+      "MLAND": 137
+    },
+    {
+      "date": "2026-07-16",
+      "MChat": 7,
+      "MCRM": 77,
+      "MMAP": 1549,
+      "MLAND": 125
+    },
+    {
+      "date": "2026-07-17",
+      "MChat": 8,
+      "MCRM": 79,
+      "MMAP": 1562,
+      "MLAND": 135
+    },
+    {
+      "date": "2026-07-18",
+      "MChat": 0,
+      "MCRM": 82,
+      "MMAP": 1393,
+      "MLAND": 93
+    },
+    {
+      "date": "2026-07-19",
+      "MChat": 0,
+      "MCRM": 63,
+      "MMAP": 1423,
+      "MLAND": 53
+    },
+    {
+      "date": "2026-07-20",
+      "MChat": 12,
+      "MCRM": 105,
+      "MMAP": 1467,
+      "MLAND": 127
+    },
+    {
+      "date": "2026-07-21",
+      "MChat": 10,
+      "MCRM": 85,
+      "MMAP": 1658,
+      "MLAND": 138
+    },
+    {
+      "date": "2026-07-22",
+      "MChat": 11,
+      "MCRM": 104,
+      "MMAP": 1481,
+      "MLAND": 151
+    },
+    {
+      "date": "2026-07-23",
+      "MChat": 14,
+      "MCRM": 96,
+      "MMAP": 1431,
+      "MLAND": 156
+    },
+    {
+      "date": "2026-07-24",
+      "MChat": 16,
+      "MCRM": 81,
+      "MMAP": 1361,
+      "MLAND": 136
+    },
+    {
+      "date": "2026-07-25",
+      "MChat": 33,
+      "MCRM": 75,
+      "MMAP": 1213,
+      "MLAND": 83
+    },
+    {
+      "date": "2026-07-26",
+      "MChat": 17,
+      "MCRM": 71,
+      "MMAP": 1148,
+      "MLAND": 66
+    },
+    {
+      "date": "2026-07-27",
+      "MChat": 16,
+      "MCRM": 105,
+      "MMAP": 1445,
+      "MLAND": 150
+    },
+    {
+      "date": "2026-07-28",
+      "MChat": 14,
+      "MCRM": 96,
+      "MMAP": 1485,
+      "MLAND": 146
+    },
+    {
+      "date": "2026-07-29",
+      "MChat": 13,
+      "MCRM": 88,
+      "MMAP": 1392,
+      "MLAND": 109
+    },
+    {
+      "date": "2026-07-30",
+      "MChat": 12,
+      "MCRM": 104,
+      "MMAP": 1379,
+      "MLAND": 148
+    },
+    {
+      "date": "2026-07-31",
+      "MChat": 9,
+      "MCRM": 79,
+      "MMAP": 1280,
+      "MLAND": 131
+    },
+    {
+      "date": "2026-08-01",
+      "MChat": 10,
+      "MCRM": 74,
+      "MMAP": 36,
+      "MLAND": 10
+    },
+    {
+      "date": "2026-08-02",
+      "MChat": 9,
+      "MCRM": 69,
+      "MMAP": 23,
+      "MLAND": 7
+    },
+    {
+      "date": "2026-08-03",
+      "MChat": 17,
+      "MCRM": 104,
+      "MMAP": 1290,
+      "MLAND": 128
+    },
+    {
+      "date": "2026-08-04",
+      "MChat": 9,
+      "MCRM": 94,
+      "MMAP": 1295,
+      "MLAND": 144
+    },
+    {
+      "date": "2026-08-05",
+      "MChat": 8,
+      "MCRM": 106,
+      "MMAP": 1260,
+      "MLAND": 133
+    },
+    {
+      "date": "2026-08-06",
+      "MChat": 5,
+      "MCRM": 111,
+      "MMAP": 1237,
+      "MLAND": 116
+    },
+    {
+      "date": "2026-08-07",
+      "MChat": 10,
+      "MCRM": 95,
+      "MMAP": 226,
+      "MLAND": 15
+    },
+    {
+      "date": "2026-08-08",
+      "MChat": 0,
+      "MCRM": 73,
+      "MMAP": 49,
+      "MLAND": 0
+    },
+    {
+      "date": "2026-08-09",
+      "MChat": 8,
+      "MCRM": 69,
+      "MMAP": 58,
+      "MLAND": 0
+    },
+    {
+      "date": "2026-08-10",
+      "MChat": 6,
+      "MCRM": 95,
+      "MMAP": 1249,
+      "MLAND": 114
+    },
+    {
+      "date": "2026-08-11",
+      "MChat": 7,
+      "MCRM": 101,
+      "MMAP": 1275,
+      "MLAND": 127
+    },
+    {
+      "date": "2026-08-12",
+      "MChat": 9,
+      "MCRM": 108,
+      "MMAP": 1272,
+      "MLAND": 126
+    },
+    {
+      "date": "2026-08-13",
+      "MChat": 7,
+      "MCRM": 86,
+      "MMAP": 1229,
+      "MLAND": 122
+    },
+    {
+      "date": "2026-08-14",
+      "MChat": 8,
+      "MCRM": 95,
+      "MMAP": 1184,
+      "MLAND": 108
+    },
+    {
+      "date": "2026-08-15",
+      "MChat": 9,
+      "MCRM": 90,
+      "MMAP": 1004,
+      "MLAND": 82
+    },
+    {
+      "date": "2026-08-16",
+      "MChat": 8,
+      "MCRM": 84,
+      "MMAP": 976,
+      "MLAND": 44
+    },
+    {
+      "date": "2026-08-17",
+      "MChat": 6,
+      "MCRM": 110,
+      "MMAP": 1179,
+      "MLAND": 111
+    },
+    {
+      "date": "2026-08-18",
+      "MChat": 11,
+      "MCRM": 0,
+      "MMAP": 1240,
+      "MLAND": 134
+    },
+    {
+      "date": "2026-08-19",
+      "MChat": 0,
+      "MCRM": 102,
+      "MMAP": 1179,
+      "MLAND": 127
+    },
+    {
+      "date": "2026-08-20",
+      "MChat": 10,
+      "MCRM": 88,
+      "MMAP": 1224,
+      "MLAND": 127
+    },
+    {
+      "date": "2026-08-21",
+      "MChat": 10,
+      "MCRM": 95,
+      "MMAP": 1125,
+      "MLAND": 129
+    },
+    {
+      "date": "2026-08-22",
+      "MChat": 3,
+      "MCRM": 84,
+      "MMAP": 945,
+      "MLAND": 70
+    },
+    {
+      "date": "2026-08-23",
+      "MChat": 8,
+      "MCRM": 71,
+      "MMAP": 839,
+      "MLAND": 56
+    },
+    {
+      "date": "2026-08-24",
+      "MChat": 10,
+      "MCRM": 108,
+      "MMAP": 1111,
+      "MLAND": 18
+    },
+    {
+      "date": "2026-08-25",
+      "MChat": 0,
+      "MCRM": 0,
+      "MMAP": 69,
+      "MLAND": 0
+    },
+    {
+      "date": "2026-08-26",
+      "MChat": 5,
+      "MCRM": 0,
+      "MMAP": 1107,
+      "MLAND": 131
+    },
+    {
+      "date": "2026-08-27",
+      "MChat": 8,
+      "MCRM": 70,
+      "MMAP": 1008,
+      "MLAND": 108
+    },
+    {
+      "date": "2026-08-28",
+      "MChat": 7,
+      "MCRM": 70,
+      "MMAP": 1065,
+      "MLAND": 16
+    },
+    {
+      "date": "2026-08-29",
+      "MChat": 12,
+      "MCRM": 67,
+      "MMAP": 59,
+      "MLAND": 61
+    },
+    {
+      "date": "2026-08-30",
+      "MChat": 3,
+      "MCRM": 74,
+      "MMAP": 52,
+      "MLAND": 0
+    },
+    {
+      "date": "2026-08-31",
+      "MChat": 7,
+      "MCRM": 73,
+      "MMAP": 910,
+      "MLAND": 12
+    },
+    {
+      "date": "2026-09-01",
+      "MChat": 6,
+      "MCRM": 61,
+      "MMAP": 859,
+      "MLAND": 16
+    },
+    {
+      "date": "2026-09-02",
+      "MChat": 6,
+      "MCRM": 63,
+      "MMAP": 832,
+      "MLAND": 43
+    },
+    {
+      "date": "2026-09-03",
+      "MChat": 7,
+      "MCRM": 91,
+      "MMAP": 1082,
+      "MLAND": 10
+    },
+    {
+      "date": "2026-09-04",
+      "MChat": 11,
+      "MCRM": 84,
+      "MMAP": 1529,
+      "MLAND": 12
+    },
+    {
+      "date": "2026-09-05",
+      "MChat": 5,
+      "MCRM": 76,
+      "MMAP": 1048,
+      "MLAND": 11
+    },
+    {
+      "date": "2026-09-06",
+      "MChat": 9,
+      "MCRM": 70,
+      "MMAP": 986,
+      "MLAND": 54
+    },
+    {
+      "date": "2026-09-07",
+      "MChat": 8,
+      "MCRM": 93,
+      "MMAP": 1302,
+      "MLAND": 139
+    },
+    {
+      "date": "2026-09-08",
+      "MChat": 6,
+      "MCRM": 105,
+      "MMAP": 1360,
+      "MLAND": 149
+    },
+    {
+      "date": "2026-09-09",
+      "MChat": 11,
+      "MCRM": 90,
+      "MMAP": 1220,
+      "MLAND": 14
+    },
+    {
+      "date": "2026-09-10",
+      "MChat": 11,
+      "MCRM": 91,
+      "MMAP": 1151,
+      "MLAND": 16
+    },
+    {
+      "date": "2026-09-11",
+      "MChat": 6,
+      "MCRM": 100,
+      "MMAP": 1059,
+      "MLAND": 18
+    },
+    {
+      "date": "2026-09-12",
+      "MChat": 7,
+      "MCRM": 83,
+      "MMAP": 947,
+      "MLAND": 11
+    },
+    {
+      "date": "2026-09-13",
+      "MChat": 6,
+      "MCRM": 65,
+      "MMAP": 874,
+      "MLAND": 7
+    },
+    {
+      "date": "2026-09-14",
+      "MChat": 10,
+      "MCRM": 92,
+      "MMAP": 1120,
+      "MLAND": 131
+    },
+    {
+      "date": "2026-09-15",
+      "MChat": 8,
+      "MCRM": 80,
+      "MMAP": 1145,
+      "MLAND": 13
+    },
+    {
+      "date": "2026-09-16",
+      "MChat": 8,
+      "MCRM": 99,
+      "MMAP": 1099,
+      "MLAND": 127
+    },
+    {
+      "date": "2026-09-17",
+      "MChat": 10,
+      "MCRM": 73,
+      "MMAP": 1079,
+      "MLAND": 13
+    },
+    {
+      "date": "2026-09-18",
+      "MChat": 10,
+      "MCRM": 77,
+      "MMAP": 1097,
+      "MLAND": 13
+    },
+    {
+      "date": "2026-09-19",
+      "MChat": 6,
+      "MCRM": 72,
+      "MMAP": 886,
+      "MLAND": 78
+    },
+    {
+      "date": "2026-09-20",
+      "MChat": 5,
+      "MCRM": 71,
+      "MMAP": 890,
+      "MLAND": 52
+    },
+    {
+      "date": "2026-09-21",
+      "MChat": 6,
+      "MCRM": 93,
+      "MMAP": 1120,
+      "MLAND": 15
+    },
+    {
+      "date": "2026-09-22",
+      "MChat": 3,
+      "MCRM": 87,
+      "MMAP": 1116,
+      "MLAND": 16
+    },
+    {
+      "date": "2026-09-23",
+      "MChat": 7,
+      "MCRM": 68,
+      "MMAP": 1125,
+      "MLAND": 10
+    },
+    {
+      "date": "2026-09-24",
+      "MChat": 8,
+      "MCRM": 85,
+      "MMAP": 1130,
+      "MLAND": 14
+    },
+    {
+      "date": "2026-09-26",
+      "MChat": 3,
+      "MCRM": 72,
+      "MMAP": 898,
+      "MLAND": 11
+    },
+    {
+      "date": "2026-09-27",
+      "MChat": 5,
+      "MCRM": 75,
+      "MMAP": 898,
+      "MLAND": 16
+    },
+    {
+      "date": "2026-09-28",
+      "MChat": 3,
+      "MCRM": 83,
+      "MMAP": 1110,
+      "MLAND": 115
+    },
+    {
+      "date": "2026-09-29",
+      "MChat": 9,
+      "MCRM": 75,
+      "MMAP": 1088,
+      "MLAND": 120
+    },
+    {
+      "date": "2026-09-30",
+      "MChat": 9,
+      "MCRM": 95,
+      "MMAP": 1130,
+      "MLAND": 122
+    },
+    {
+      "date": "2026-10-01",
+      "MChat": 7,
+      "MCRM": 80,
+      "MMAP": 1154,
+      "MLAND": 111
+    },
+    {
+      "date": "2026-10-02",
+      "MChat": 6,
+      "MCRM": 74,
+      "MMAP": 1176,
+      "MLAND": 113
+    },
+    {
+      "date": "2026-10-03",
+      "MChat": 6,
+      "MCRM": 63,
+      "MMAP": 967,
+      "MLAND": 63
+    },
+    {
+      "date": "2026-10-04",
+      "MChat": 3,
+      "MCRM": 68,
+      "MMAP": 947,
+      "MLAND": 48
+    },
+    {
+      "date": "2026-10-05",
+      "MChat": 7,
+      "MCRM": 88,
+      "MMAP": 1129,
+      "MLAND": 129
+    },
+    {
+      "date": "2026-10-06",
+      "MChat": 5,
+      "MCRM": 85,
+      "MMAP": 1165,
+      "MLAND": 101
+    },
+    {
+      "date": "2026-10-07",
+      "MChat": 0,
+      "MCRM": 0,
+      "MMAP": 1041,
+      "MLAND": 124
+    },
+    {
+      "date": "2026-10-08",
+      "MChat": 0,
+      "MCRM": 0,
+      "MMAP": 75,
+      "MLAND": 123
+    },
+    {
+      "date": "2026-10-09",
+      "MChat": 5,
+      "MCRM": 71,
+      "MMAP": 1091,
+      "MLAND": 122
+    },
+    {
+      "date": "2026-10-10",
+      "MChat": 3,
+      "MCRM": 67,
+      "MMAP": 905,
+      "MLAND": 78
+    },
+    {
+      "date": "2026-10-11",
+      "MChat": 5,
+      "MCRM": 61,
+      "MMAP": 946,
+      "MLAND": 41
+    },
+    {
+      "date": "2026-10-12",
+      "MChat": 5,
+      "MCRM": 66,
+      "MMAP": 1167,
+      "MLAND": 115
+    },
+    {
+      "date": "2026-10-13",
+      "MChat": 4,
+      "MCRM": 67,
+      "MMAP": 1274,
+      "MLAND": 111
+    },
+    {
+      "date": "2026-10-14",
+      "MChat": 5,
+      "MCRM": 75,
+      "MMAP": 1260,
+      "MLAND": 106
+    },
+    {
+      "date": "2026-10-15",
+      "MChat": 7,
+      "MCRM": 73,
+      "MMAP": 1244,
+      "MLAND": 115
+    },
+    {
+      "date": "2026-10-16",
+      "MChat": 6,
+      "MCRM": 65,
+      "MMAP": 1187,
+      "MLAND": 110
+    },
+    {
+      "date": "2026-10-17",
+      "MChat": 6,
+      "MCRM": 61,
+      "MMAP": 967,
+      "MLAND": 50
+    },
+    {
+      "date": "2026-10-18",
+      "MChat": 5,
+      "MCRM": 45,
+      "MMAP": 973,
+      "MLAND": 36
+    },
+    {
+      "date": "2026-10-19",
+      "MChat": 12,
+      "MCRM": 70,
+      "MMAP": 958,
+      "MLAND": 105
+    },
+    {
+      "date": "2026-10-20",
+      "MChat": 4,
+      "MCRM": 70,
+      "MMAP": 1058,
+      "MLAND": 98
+    },
+    {
+      "date": "2026-10-21",
+      "MChat": 1,
+      "MCRM": 70,
+      "MMAP": 1150,
+      "MLAND": 92
+    },
+    {
+      "date": "2026-10-22",
+      "MChat": 5,
+      "MCRM": 69,
+      "MMAP": 1130,
+      "MLAND": 118
+    },
+    {
+      "date": "2026-10-23",
+      "MChat": 3,
+      "MCRM": 73,
+      "MMAP": 134,
+      "MLAND": 104
+    },
+    {
+      "date": "2026-10-24",
+      "MChat": 3,
+      "MCRM": 61,
+      "MMAP": 976,
+      "MLAND": 71
+    },
+    {
+      "date": "2026-10-25",
+      "MChat": 2,
+      "MCRM": 59,
+      "MMAP": 957,
+      "MLAND": 48
+    },
+    {
+      "date": "2026-10-26",
+      "MChat": 3,
+      "MCRM": 74,
+      "MMAP": 1120,
+      "MLAND": 115
+    },
+    {
+      "date": "2026-10-27",
+      "MChat": 25,
+      "MCRM": 77,
+      "MMAP": 1146,
+      "MLAND": 114
+    },
+    {
+      "date": "2026-10-28",
+      "MChat": 15,
+      "MCRM": 78,
+      "MMAP": 1115,
+      "MLAND": 130
+    },
+    {
+      "date": "2026-10-29",
+      "MChat": 6,
+      "MCRM": 81,
+      "MMAP": 1064,
+      "MLAND": 121
+    },
+    {
+      "date": "2026-10-30",
+      "MChat": 3,
+      "MCRM": 77,
+      "MMAP": 1045,
+      "MLAND": 116
+    },
+    {
+      "date": "2026-10-31",
+      "MChat": 3,
+      "MCRM": 57,
+      "MMAP": 935,
+      "MLAND": 73
+    },
+    {
+      "date": "2026-11-01",
+      "MChat": 1,
+      "MCRM": 60,
+      "MMAP": 939,
+      "MLAND": 60
+    },
+    {
+      "date": "2026-11-02",
+      "MChat": 1,
+      "MCRM": 77,
+      "MMAP": 1066,
+      "MLAND": 10
+    },
+    {
+      "date": "2026-11-03",
+      "MChat": 2,
+      "MCRM": 72,
+      "MMAP": 1127,
+      "MLAND": 14
+    },
+    {
+      "date": "2026-11-04",
+      "MChat": 3,
+      "MCRM": 63,
+      "MMAP": 1186,
+      "MLAND": 17
+    },
+    {
+      "date": "2026-11-05",
+      "MChat": 2,
+      "MCRM": 79,
+      "MMAP": 1171,
+      "MLAND": 104
+    },
+    {
+      "date": "2026-11-06",
+      "MChat": 1,
+      "MCRM": 60,
+      "MMAP": 1124,
+      "MLAND": 8
+    },
+    {
+      "date": "2026-11-07",
+      "MChat": 0,
+      "MCRM": 56,
+      "MMAP": 927,
+      "MLAND": 14
+    },
+    {
+      "date": "2026-11-08",
+      "MChat": 3,
+      "MCRM": 54,
+      "MMAP": 881,
+      "MLAND": 7
+    },
+    {
+      "date": "2026-11-09",
+      "MChat": 0,
+      "MCRM": 58,
+      "MMAP": 891,
+      "MLAND": 12
+    },
+    {
+      "date": "2026-11-10",
+      "MChat": 1,
+      "MCRM": 67,
+      "MMAP": 994,
+      "MLAND": 104
+    },
+    {
+      "date": "2026-11-11",
+      "MChat": 2,
+      "MCRM": 67,
+      "MMAP": 1028,
+      "MLAND": 113
+    },
+    {
+      "date": "2026-11-12",
+      "MChat": 0,
+      "MCRM": 72,
+      "MMAP": 188,
+      "MLAND": 105
+    },
+    {
+      "date": "2026-11-13",
+      "MChat": 1,
+      "MCRM": 67,
+      "MMAP": 185,
+      "MLAND": 96
+    },
+    {
+      "date": "2026-11-14",
+      "MChat": 0,
+      "MCRM": 61,
+      "MMAP": 172,
+      "MLAND": 56
+    },
+    {
+      "date": "2026-11-15",
+      "MChat": 1,
+      "MCRM": 54,
+      "MMAP": 779,
+      "MLAND": 42
+    },
+    {
+      "date": "2026-11-16",
+      "MChat": 1,
+      "MCRM": 81,
+      "MMAP": 977,
+      "MLAND": 99
+    },
+    {
+      "date": "2026-11-17",
+      "MChat": 2,
+      "MCRM": 74,
+      "MMAP": 1058,
+      "MLAND": 94
+    },
+    {
+      "date": "2026-11-18",
+      "MChat": 1,
+      "MCRM": 62,
+      "MMAP": 971,
+      "MLAND": 111
+    },
+    {
+      "date": "2026-11-19",
+      "MChat": 2,
+      "MCRM": 64,
+      "MMAP": 1006,
+      "MLAND": 93
+    },
+    {
+      "date": "2026-11-20",
+      "MChat": 0,
+      "MCRM": 69,
+      "MMAP": 942,
+      "MLAND": 102
+    },
+    {
+      "date": "2026-11-21",
+      "MChat": 0,
+      "MCRM": 53,
+      "MMAP": 804,
+      "MLAND": 46
+    },
+    {
+      "date": "2026-11-22",
+      "MChat": 2,
+      "MCRM": 46,
+      "MMAP": 840,
+      "MLAND": 41
+    },
+    {
+      "date": "2026-11-23",
+      "MChat": 1,
+      "MCRM": 59,
+      "MMAP": 982,
+      "MLAND": 77
+    },
+    {
+      "date": "2026-11-24",
+      "MChat": 2,
+      "MCRM": 58,
+      "MMAP": 866,
+      "MLAND": 44
+    },
+    {
+      "date": "2026-11-25",
+      "MChat": 4,
+      "MCRM": 64,
+      "MMAP": 1069,
+      "MLAND": 101
+    },
+    {
+      "date": "2026-11-26",
+      "MChat": 1,
+      "MCRM": 77,
+      "MMAP": 1045,
+      "MLAND": 96
+    },
+    {
+      "date": "2026-11-27",
+      "MChat": 1,
+      "MCRM": 67,
+      "MMAP": 992,
+      "MLAND": 15
+    },
+    {
+      "date": "2026-11-28",
+      "MChat": 3,
+      "MCRM": 59,
+      "MMAP": 825,
+      "MLAND": 79
+    },
+    {
+      "date": "2026-11-29",
+      "MChat": 3,
+      "MCRM": 42,
+      "MMAP": 713,
+      "MLAND": 42
+    },
+    {
+      "date": "2026-11-30",
+      "MChat": 1,
+      "MCRM": 70,
+      "MMAP": 997,
+      "MLAND": 116
+    }
+  ],
+  "wauTotal": [
+    {
+      "week": "2025-12-01",
+      "wau": 8127
+    },
+    {
+      "week": "2025-12-08",
+      "wau": 8373
+    },
+    {
+      "week": "2025-12-15",
+      "wau": 9814
+    },
+    {
+      "week": "2025-12-22",
+      "wau": 9857
+    },
+    {
+      "week": "2025-12-29",
+      "wau": 7951
+    },
+    {
+      "week": "2026-01-05",
+      "wau": 7918
+    },
+    {
+      "week": "2026-01-12",
+      "wau": 8635
+    },
+    {
+      "week": "2026-01-19",
+      "wau": 8252
+    },
+    {
+      "week": "2026-01-26",
+      "wau": 8344
+    },
+    {
+      "week": "2026-02-02",
+      "wau": 6568
+    },
+    {
+      "week": "2026-02-09",
+      "wau": 5511
+    },
+    {
+      "week": "2026-02-16",
+      "wau": 5058
+    },
+    {
+      "week": "2026-02-23",
+      "wau": 7291
+    },
+    {
+      "week": "2026-03-02",
+      "wau": 8258
+    },
+    {
+      "week": "2026-03-09",
+      "wau": 8840
+    },
+    {
+      "week": "2026-03-16",
+      "wau": 8318
+    },
+    {
+      "week": "2026-03-23",
+      "wau": 8301
+    },
+    {
+      "week": "2026-03-30",
+      "wau": 8039
+    },
+    {
+      "week": "2026-04-06",
+      "wau": 7753
+    },
+    {
+      "week": "2026-04-13",
+      "wau": 7786
+    },
+    {
+      "week": "2026-04-20",
+      "wau": 8564
+    },
+    {
+      "week": "2026-04-27",
+      "wau": 7258
+    },
+    {
+      "week": "2026-05-04",
+      "wau": 8267
+    },
+    {
+      "week": "2026-05-11",
+      "wau": 9122
+    },
+    {
+      "week": "2026-05-18",
+      "wau": 9360
+    },
+    {
+      "week": "2026-05-25",
+      "wau": 8098
+    },
+    {
+      "week": "2026-06-01",
+      "wau": 7271
+    },
+    {
+      "week": "2026-06-08",
+      "wau": 7321
+    },
+    {
+      "week": "2026-06-15",
+      "wau": 6716
+    },
+    {
+      "week": "2026-06-22",
+      "wau": 6754
+    },
+    {
+      "week": "2026-06-29",
+      "wau": 7549
+    },
+    {
+      "week": "2026-07-06",
+      "wau": 706
+    },
+    {
+      "week": "2026-07-13",
+      "wau": 6990
+    },
+    {
+      "week": "2026-07-20",
+      "wau": 6331
+    },
+    {
+      "week": "2026-07-27",
+      "wau": 5151
+    },
+    {
+      "week": "2026-08-03",
+      "wau": 4295
+    },
+    {
+      "week": "2026-08-10",
+      "wau": 5560
+    },
+    {
+      "week": "2026-08-17",
+      "wau": 5325
+    },
+    {
+      "week": "2026-08-24",
+      "wau": 3631
+    },
+    {
+      "week": "2026-08-31",
+      "wau": 5168
+    },
+    {
+      "week": "2026-09-07",
+      "wau": 5288
+    },
+    {
+      "week": "2026-09-14",
+      "wau": 5019
+    },
+    {
+      "week": "2026-09-21",
+      "wau": 4376
+    },
+    {
+      "week": "2026-09-28",
+      "wau": 5138
+    },
+    {
+      "week": "2026-10-05",
+      "wau": 4557
+    },
+    {
+      "week": "2026-10-12",
+      "wau": 5476
+    },
+    {
+      "week": "2026-10-19",
+      "wau": 4555
+    },
+    {
+      "week": "2026-10-26",
+      "wau": 4888
+    },
+    {
+      "week": "2026-11-02",
+      "wau": 4889
+    },
+    {
+      "week": "2026-11-09",
+      "wau": 3562
+    },
+    {
+      "week": "2026-11-16",
+      "wau": 4516
+    },
+    {
+      "week": "2026-11-23",
+      "wau": 4511
+    },
+    {
+      "week": "2026-11-30",
+      "wau": 1178
+    }
+  ],
+  "wauByProduct": [
+    {
+      "week": "2025-12-01",
+      "MChat": 35,
+      "MCRM": 248,
+      "MMAP": 7505,
+      "MLAND": 441
+    },
+    {
+      "week": "2025-12-08",
+      "MChat": 25,
+      "MCRM": 215,
+      "MMAP": 7796,
+      "MLAND": 417
+    },
+    {
+      "week": "2025-12-15",
+      "MChat": 41,
+      "MCRM": 267,
+      "MMAP": 9222,
+      "MLAND": 395
+    },
+    {
+      "week": "2025-12-22",
+      "MChat": 34,
+      "MCRM": 234,
+      "MMAP": 9318,
+      "MLAND": 374
+    },
+    {
+      "week": "2025-12-29",
+      "MChat": 46,
+      "MCRM": 223,
+      "MMAP": 7455,
+      "MLAND": 331
+    },
+    {
+      "week": "2026-01-05",
+      "MChat": 32,
+      "MCRM": 225,
+      "MMAP": 7350,
+      "MLAND": 389
+    },
+    {
+      "week": "2026-01-12",
+      "MChat": 51,
+      "MCRM": 253,
+      "MMAP": 8063,
+      "MLAND": 369
+    },
+    {
+      "week": "2026-01-19",
+      "MChat": 32,
+      "MCRM": 236,
+      "MMAP": 7691,
+      "MLAND": 369
+    },
+    {
+      "week": "2026-01-26",
+      "MChat": 23,
+      "MCRM": 190,
+      "MMAP": 7900,
+      "MLAND": 281
+    },
+    {
+      "week": "2026-02-02",
+      "MChat": 39,
+      "MCRM": 145,
+      "MMAP": 6211,
+      "MLAND": 221
+    },
+    {
+      "week": "2026-02-09",
+      "MChat": 29,
+      "MCRM": 131,
+      "MMAP": 5249,
+      "MLAND": 135
+    },
+    {
+      "week": "2026-02-16",
+      "MChat": 26,
+      "MCRM": 97,
+      "MMAP": 4893,
+      "MLAND": 59
+    },
+    {
+      "week": "2026-02-23",
+      "MChat": 29,
+      "MCRM": 171,
+      "MMAP": 6901,
+      "MLAND": 240
+    },
+    {
+      "week": "2026-03-02",
+      "MChat": 28,
+      "MCRM": 178,
+      "MMAP": 7780,
+      "MLAND": 333
+    },
+    {
+      "week": "2026-03-09",
+      "MChat": 30,
+      "MCRM": 209,
+      "MMAP": 8271,
+      "MLAND": 399
+    },
+    {
+      "week": "2026-03-16",
+      "MChat": 26,
+      "MCRM": 208,
+      "MMAP": 7760,
+      "MLAND": 402
+    },
+    {
+      "week": "2026-03-23",
+      "MChat": 35,
+      "MCRM": 250,
+      "MMAP": 7693,
+      "MLAND": 413
+    },
+    {
+      "week": "2026-03-30",
+      "MChat": 36,
+      "MCRM": 244,
+      "MMAP": 7435,
+      "MLAND": 409
+    },
+    {
+      "week": "2026-04-06",
+      "MChat": 39,
+      "MCRM": 264,
+      "MMAP": 7077,
+      "MLAND": 452
+    },
+    {
+      "week": "2026-04-13",
+      "MChat": 45,
+      "MCRM": 243,
+      "MMAP": 7176,
+      "MLAND": 397
+    },
+    {
+      "week": "2026-04-20",
+      "MChat": 37,
+      "MCRM": 263,
+      "MMAP": 7970,
+      "MLAND": 384
+    },
+    {
+      "week": "2026-04-27",
+      "MChat": 28,
+      "MCRM": 186,
+      "MMAP": 6840,
+      "MLAND": 259
+    },
+    {
+      "week": "2026-05-04",
+      "MChat": 30,
+      "MCRM": 238,
+      "MMAP": 7737,
+      "MLAND": 327
+    },
+    {
+      "week": "2026-05-11",
+      "MChat": 28,
+      "MCRM": 245,
+      "MMAP": 8578,
+      "MLAND": 347
+    },
+    {
+      "week": "2026-05-18",
+      "MChat": 29,
+      "MCRM": 244,
+      "MMAP": 8815,
+      "MLAND": 343
+    },
+    {
+      "week": "2026-05-25",
+      "MChat": 31,
+      "MCRM": 222,
+      "MMAP": 7557,
+      "MLAND": 354
+    },
+    {
+      "week": "2026-06-01",
+      "MChat": 31,
+      "MCRM": 185,
+      "MMAP": 6784,
+      "MLAND": 319
+    },
+    {
+      "week": "2026-06-08",
+      "MChat": 28,
+      "MCRM": 193,
+      "MMAP": 6839,
+      "MLAND": 310
+    },
+    {
+      "week": "2026-06-15",
+      "MChat": 26,
+      "MCRM": 185,
+      "MMAP": 6254,
+      "MLAND": 294
+    },
+    {
+      "week": "2026-06-22",
+      "MChat": 24,
+      "MCRM": 190,
+      "MMAP": 6224,
+      "MLAND": 372
+    },
+    {
+      "week": "2026-06-29",
+      "MChat": 25,
+      "MCRM": 206,
+      "MMAP": 7023,
+      "MLAND": 332
+    },
+    {
+      "week": "2026-07-06",
+      "MChat": 0,
+      "MCRM": 0,
+      "MMAP": 694,
+      "MLAND": 12
+    },
+    {
+      "week": "2026-07-13",
+      "MChat": 25,
+      "MCRM": 184,
+      "MMAP": 6457,
+      "MLAND": 367
+    },
+    {
+      "week": "2026-07-20",
+      "MChat": 59,
+      "MCRM": 192,
+      "MMAP": 5782,
+      "MLAND": 361
+    },
+    {
+      "week": "2026-07-27",
+      "MChat": 42,
+      "MCRM": 200,
+      "MMAP": 4613,
+      "MLAND": 336
+    },
+    {
+      "week": "2026-08-03",
+      "MChat": 34,
+      "MCRM": 237,
+      "MMAP": 3796,
+      "MLAND": 275
+    },
+    {
+      "week": "2026-08-10",
+      "MChat": 31,
+      "MCRM": 210,
+      "MMAP": 5051,
+      "MLAND": 324
+    },
+    {
+      "week": "2026-08-17",
+      "MChat": 29,
+      "MCRM": 202,
+      "MMAP": 4807,
+      "MLAND": 338
+    },
+    {
+      "week": "2026-08-24",
+      "MChat": 28,
+      "MCRM": 174,
+      "MMAP": 3235,
+      "MLAND": 223
+    },
+    {
+      "week": "2026-08-31",
+      "MChat": 28,
+      "MCRM": 186,
+      "MMAP": 4864,
+      "MLAND": 122
+    },
+    {
+      "week": "2026-09-07",
+      "MChat": 30,
+      "MCRM": 223,
+      "MMAP": 4834,
+      "MLAND": 260
+    },
+    {
+      "week": "2026-09-14",
+      "MChat": 26,
+      "MCRM": 181,
+      "MMAP": 4588,
+      "MLAND": 268
+    },
+    {
+      "week": "2026-09-21",
+      "MChat": 19,
+      "MCRM": 178,
+      "MMAP": 4148,
+      "MLAND": 59
+    },
+    {
+      "week": "2026-09-28",
+      "MChat": 24,
+      "MCRM": 195,
+      "MMAP": 4645,
+      "MLAND": 328
+    },
+    {
+      "week": "2026-10-05",
+      "MChat": 14,
+      "MCRM": 155,
+      "MMAP": 4108,
+      "MLAND": 316
+    },
+    {
+      "week": "2026-10-12",
+      "MChat": 18,
+      "MCRM": 156,
+      "MMAP": 5031,
+      "MLAND": 310
+    },
+    {
+      "week": "2026-10-19",
+      "MChat": 25,
+      "MCRM": 175,
+      "MMAP": 4083,
+      "MLAND": 314
+    },
+    {
+      "week": "2026-10-26",
+      "MChat": 38,
+      "MCRM": 191,
+      "MMAP": 4370,
+      "MLAND": 361
+    },
+    {
+      "week": "2026-11-02",
+      "MChat": 7,
+      "MCRM": 164,
+      "MMAP": 4595,
+      "MLAND": 149
+    },
+    {
+      "week": "2026-11-09",
+      "MChat": 3,
+      "MCRM": 148,
+      "MMAP": 3163,
+      "MLAND": 274
+    },
+    {
+      "week": "2026-11-16",
+      "MChat": 5,
+      "MCRM": 159,
+      "MMAP": 4103,
+      "MLAND": 277
+    },
+    {
+      "week": "2026-11-23",
+      "MChat": 8,
+      "MCRM": 150,
+      "MMAP": 4129,
+      "MLAND": 250
+    },
+    {
+      "week": "2026-11-30",
+      "MChat": 1,
+      "MCRM": 70,
+      "MMAP": 997,
+      "MLAND": 116
+    }
+  ]
+}
