@@ -11,7 +11,13 @@ import {
 } from '../utils/formatters';
 import { ChevronRight } from 'lucide-react';
 
-export default function ProductComparison({ productsData, selectedMonths, onSelectProduct }) {
+export default function ProductComparison({
+  productsData,
+  selectedMonths,
+  onSelectProduct,
+  showCharts = true,
+  showTable = true,
+}) {
   const rows = useMemo(() => {
     return PRODUCT_ORDER.map((key) => {
       const agg = aggregateMonths(productsData[key] || {}, selectedMonths);
@@ -125,32 +131,35 @@ export default function ProductComparison({ productsData, selectedMonths, onSele
   return (
     <div className="space-y-6">
       {/* Charts row */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
-        <div className="lg:col-span-7 bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5">
-          <div className="mb-3">
-            <h3 className="text-base font-bold text-slate-900">So sánh quy mô Phễu giữa các sản phẩm</h3>
-            <p className="text-xs text-slate-500">Thang Logarit giúp quan sát đồng thời sản phẩm lớn (MMAP, MLAND) và sản phẩm ngách</p>
-          </div>
-          <EChartBox option={trafficBarOption} className="w-full h-72" />
-        </div>
-
-        <div className="lg:col-span-5 bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5">
-          <div className="mb-3">
-            <h3 className="text-base font-bold text-slate-900">Cơ cấu Doanh thu theo sản phẩm</h3>
-            <p className="text-xs text-slate-500">Tổng doanh thu kỳ chọn: <b className="text-slate-700">{formatVND(totalRevenue)}</b></p>
-          </div>
-          {totalRevenue > 0 ? (
-            <EChartBox option={revenueOption} className="w-full h-72" />
-          ) : (
-            <div className="h-72 flex items-center justify-center text-sm text-slate-400">
-              Không có doanh thu phát sinh trong giai đoạn này
+      {showCharts && (
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <div className="lg:col-span-7 bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5">
+            <div className="mb-3">
+              <h3 className="text-base font-bold text-slate-900">So sánh quy mô Phễu giữa các sản phẩm</h3>
+              <p className="text-xs text-slate-500">Thang Logarit giúp quan sát đồng thời sản phẩm lớn (MMAP, MLAND) và sản phẩm ngách</p>
             </div>
-          )}
+            <EChartBox option={trafficBarOption} className="w-full h-72" />
+          </div>
+
+          <div className="lg:col-span-5 bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5">
+            <div className="mb-3">
+              <h3 className="text-base font-bold text-slate-900">Cơ cấu Doanh thu theo sản phẩm</h3>
+              <p className="text-xs text-slate-500">Tổng doanh thu kỳ chọn: <b className="text-slate-700">{formatVND(totalRevenue)}</b></p>
+            </div>
+            {totalRevenue > 0 ? (
+              <EChartBox option={revenueOption} className="w-full h-72" />
+            ) : (
+              <div className="h-72 flex items-center justify-center text-sm text-slate-400">
+                Không có doanh thu phát sinh trong giai đoạn này
+              </div>
+            )}
+          </div>
         </div>
-      </div>
+      )}
 
       {/* Product breakdown table */}
-      <div className="bg-white rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden">
+      {showTable && (
+        <div className="bg-white rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden">
         <div className="px-5 py-4 border-b border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
           <div>
             <h3 className="text-base font-bold text-slate-900">Bảng tổng hợp chỉ số tất cả sản phẩm</h3>
@@ -235,7 +244,8 @@ export default function ProductComparison({ productsData, selectedMonths, onSele
             </tbody>
           </table>
         </div>
-      </div>
+        </div>
+      )}
     </div>
   );
 }

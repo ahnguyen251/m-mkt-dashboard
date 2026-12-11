@@ -292,7 +292,7 @@ export default function App() {
           subtitle={`Giai đoạn: ${periodLabel} · Tỷ lệ chuyển đổi từng bước từ Truy cập → MAU → Đăng ký → Trả tiền → Quay lại`}
         />
 
-        {/* 3. Product Comparison (Overview only) */}
+        {/* 3. Product Comparison Charts (Overview only) */}
         {selectedProduct === 'Total' && (
           <ProductComparison
             productsData={dataset.products}
@@ -301,12 +301,9 @@ export default function App() {
               setSelectedProduct(p);
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
+            showCharts={true}
+            showTable={false}
           />
-        )}
-
-        {/* 3b. Cross-sell Matrix & Returning Customers (Overview & Core products) */}
-        {(selectedProduct === 'Total' || ['MLAND', 'MMAP', 'MCRM'].includes(selectedProduct)) && (
-          <CrossSellSection crossSell={dataset.crossSell} selectedProduct={selectedProduct} />
         )}
 
         {/* 4. Monthly Trend Chart */}
@@ -323,7 +320,26 @@ export default function App() {
         {/* 5. DAU / WAU Chart (for Total and supported products) */}
         <DauWauSection data={dataset} selectedProduct={selectedProduct} />
 
-        {/* 6. Monthly Detail Table */}
+        {/* 6. Cross-sell Matrix & Returning Customers (Overview & Core products) */}
+        {(selectedProduct === 'Total' || ['MLAND', 'MMAP', 'MCRM'].includes(selectedProduct)) && (
+          <CrossSellSection crossSell={dataset.crossSell} selectedProduct={selectedProduct} />
+        )}
+
+        {/* 7. Product Summary Table (Overview only, placed after DAU/WAU & Cross-sell) */}
+        {selectedProduct === 'Total' && (
+          <ProductComparison
+            productsData={dataset.products}
+            selectedMonths={selectedMonths}
+            onSelectProduct={(p) => {
+              setSelectedProduct(p);
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            showCharts={false}
+            showTable={true}
+          />
+        )}
+
+        {/* 8. Monthly Detail Table */}
         <MonthlyDetailTable
           seriesByMonth={activeSeries}
           months={months}
