@@ -12,6 +12,7 @@ import FunnelSection from './components/FunnelSection';
 import ProductComparison from './components/ProductComparison';
 import TrendCharts from './components/TrendCharts';
 import DauWauSection from './components/DauWauSection';
+import CrossSellSection from './components/CrossSellSection';
 import MonthlyDetailTable from './components/MonthlyDetailTable';
 import {
   BarChart3,
@@ -78,7 +79,7 @@ export default function App() {
     if (!file) return;
     try {
       const parsed = await parseExcelFile(file);
-      setDataset(parsed);
+      setDataset((prev) => ({ ...parsed, crossSell: parsed.crossSell || prev.crossSell }));
       setSingleMonth(parsed.months[parsed.months.length - 1]);
       setUploadStatus({ type: 'ok', text: `Đã cập nhật từ "${file.name}"` });
     } catch (err) {
@@ -301,6 +302,11 @@ export default function App() {
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
           />
+        )}
+
+        {/* 3b. Cross-sell Matrix & Returning Customers (Overview & Core products) */}
+        {(selectedProduct === 'Total' || ['MLAND', 'MMAP', 'MCRM'].includes(selectedProduct)) && (
+          <CrossSellSection crossSell={dataset.crossSell} selectedProduct={selectedProduct} />
         )}
 
         {/* 4. Monthly Trend Chart */}

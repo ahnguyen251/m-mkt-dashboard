@@ -5544,5 +5544,39 @@
       "MMAP": 997,
       "MLAND": 116
     }
-  ]
+  ],
+  "crossSell": {
+    "products": [
+      "MLAND",
+      "MCRM",
+      "MMAP"
+    ],
+    "matrix": {
+      "MCRM": {
+        "MLAND": 0,
+        "MCRM": 14,
+        "MMAP": 2
+      },
+      "MLAND": {
+        "MLAND": 58,
+        "MCRM": 0,
+        "MMAP": 7
+      },
+      "MMAP": {
+        "MLAND": 7,
+        "MCRM": 2,
+        "MMAP": 1332
+      }
+    },
+    "returningGroups": [
+      {
+        "label": "1 sản phẩm",
+        "count": 1386
+      },
+      {
+        "label": "Từ 2 sản phẩm trở lên",
+        "count": 9
+      }
+    ]
+  }
 }
